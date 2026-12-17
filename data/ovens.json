@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "title": "OvenSelect — 30\" Slide-In Steam-Bake Range Finder",
+    "title": "OvenSelect — 30\" Steam-Bake Range & Built-In Oven Finder",
     "lastUpdated": "2026-12-16",
     "currency": "USD",
-    "notes": "All models are ~30\" wide front-control / slide-in ranges verified to offer steam baking (excluding steam-clean-only ovens). Street prices are observed US retail prices and fluctuate with promotions."
+    "notes": "All models are ~30\" wide slide-in, freestanding, pro-style, or built-in ovens verified to offer steam baking or combi-steam (no downdraft models; no steam-clean-only ovens). Built-in ovens are filtered out by default."
   },
   "featureDefinitions": [
     {
@@ -11,6 +11,18 @@
       "label": "True / European Convection",
       "category": "Cooking",
       "description": "Dedicated third heating element behind the convection fan for even multi-rack baking."
+    },
+    {
+      "key": "steamSousVide",
+      "label": "True Steam Sous Vide",
+      "category": "Steam",
+      "description": "Low-temperature precision sous vide powered by real steam (not dry airflow)."
+    },
+    {
+      "key": "trueCombiSteam",
+      "label": "100% Pure Steam / Combi-Steam",
+      "category": "Steam",
+      "description": "Dedicated steam generator capable of 100% pure steam cooking as well as combined steam + convection baking."
     },
     {
       "key": "steamRoast",
@@ -176,7 +188,9 @@
         "physicalKnobs": false,
         "telescopicRack": false,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Standout value for 30\" induction with 15+ Total Convection modes including Steam Bake & Steam Roast",
@@ -226,7 +240,8 @@
           "youtubeId": "FkE9YsipVy4",
           "url": "https://www.youtube.com/watch?v=FkE9YsipVy4"
         }
-      ]
+      ],
+      "installationType": "slide-in"
     },
     {
       "id": "frigidaire-gcfi3070bf",
@@ -288,7 +303,9 @@
         "physicalKnobs": false,
         "telescopicRack": false,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Adds dedicated 750°F+ Stone-Baked Pizza mode with included pizza stone, shield, and peel",
@@ -334,7 +351,8 @@
           "youtubeId": "jFGZZGD9NK0",
           "url": "https://www.youtube.com/watch?v=jFGZZGD9NK0"
         }
-      ]
+      ],
+      "installationType": "slide-in"
     },
     {
       "id": "frigidaire-pcfi3080af",
@@ -396,7 +414,9 @@
         "physicalKnobs": true,
         "telescopicRack": true,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Rare induction range with physical heavy-duty metallic knobs instead of touch-only burner controls",
@@ -442,7 +462,8 @@
           "youtubeId": "K8YCZjMIP2U",
           "url": "https://www.youtube.com/watch?v=K8YCZjMIP2U"
         }
-      ]
+      ],
+      "installationType": "slide-in"
     },
     {
       "id": "frigidaire-pcfi3085bf",
@@ -504,7 +525,9 @@
         "physicalKnobs": false,
         "telescopicRack": true,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Scratch-resistant MatteGuard glass cooktop reduces smudges and glare",
@@ -548,7 +571,8 @@
           "caption": "Included Stone-Baked Pizza accessories"
         }
       ],
-      "videos": []
+      "videos": [],
+      "installationType": "slide-in"
     },
     {
       "id": "kitchenaid-ksis730pss",
@@ -610,7 +634,9 @@
         "physicalKnobs": true,
         "telescopicRack": true,
         "sabbathMode": false,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Generous 6.4 cu. ft. Even-Heat True Convection cavity with included Air Fry basket",
@@ -658,7 +684,8 @@
           "caption": "Exterior & installation dimensions diagram"
         }
       ],
-      "videos": []
+      "videos": [],
+      "installationType": "slide-in"
     },
     {
       "id": "miele-hr16223i",
@@ -720,7 +747,9 @@
         "physicalKnobs": true,
         "telescopicRack": true,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Best-in-class active Moisture Plus steam injection with automated timed steam bursts",
@@ -761,7 +790,8 @@
           "youtubeId": "0LKHM3DOlHA",
           "url": "https://www.youtube.com/watch?v=0LKHM3DOlHA"
         }
-      ]
+      ],
+      "installationType": "pro-style"
     },
     {
       "id": "frigidaire-gcfg3060bf",
@@ -823,7 +853,9 @@
         "physicalKnobs": true,
         "telescopicRack": false,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "15+ Total Convection modes including Steam Bake, Steam Roast, Air Fry, Air Sous Vide & Bread Proof",
@@ -869,7 +901,8 @@
           "youtubeId": "NNPkrpeE6mk",
           "url": "https://www.youtube.com/watch?v=NNPkrpeE6mk"
         }
-      ]
+      ],
+      "installationType": "slide-in"
     },
     {
       "id": "frigidaire-gcfg3070bf",
@@ -931,7 +964,9 @@
         "physicalKnobs": true,
         "telescopicRack": false,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Combines Steam Bake, Steam Roast, and high-heat Stone-Baked Pizza kit in a 30\" gas range",
@@ -971,7 +1006,8 @@
           "caption": "Included Stone-Baked Pizza kit"
         }
       ],
-      "videos": []
+      "videos": [],
+      "installationType": "slide-in"
     },
     {
       "id": "frigidaire-pcfg3080af",
@@ -1033,7 +1069,9 @@
         "physicalKnobs": true,
         "telescopicRack": true,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Rare 6-burner gas cooktop in a 30\" slide-in footprint with included cast-iron griddle",
@@ -1079,7 +1117,8 @@
           "youtubeId": "Cz7OZfS-Zrs",
           "url": "https://www.youtube.com/watch?v=Cz7OZfS-Zrs"
         }
-      ]
+      ],
+      "installationType": "slide-in"
     },
     {
       "id": "kitchenaid-ksgg700ess",
@@ -1141,7 +1180,9 @@
         "physicalKnobs": true,
         "telescopicRack": false,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Classic KitchenAid slide-in fit with Even-Heat True Convection and EasyConvect conversion",
@@ -1187,7 +1228,8 @@
           "youtubeId": "PzN0Af4F6-w",
           "url": "https://www.youtube.com/watch?v=PzN0Af4F6-w"
         }
-      ]
+      ],
+      "installationType": "slide-in"
     },
     {
       "id": "kitchenaid-ksdb900ess",
@@ -1249,7 +1291,9 @@
         "physicalKnobs": true,
         "telescopicRack": true,
         "sabbathMode": true,
-        "dualFuel": true
+        "dualFuel": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Massive 7.1 cu. ft. total capacity (6.4 cu. ft. main oven + functional 0.7 cu. ft. Baking Drawer)",
@@ -1298,7 +1342,8 @@
           "caption": "Exterior & cutout dimensions diagram"
         }
       ],
-      "videos": []
+      "videos": [],
+      "installationType": "slide-in"
     },
     {
       "id": "miele-hr19243g",
@@ -1360,7 +1405,9 @@
         "physicalKnobs": true,
         "telescopicRack": true,
         "sabbathMode": true,
-        "dualFuel": true
+        "dualFuel": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Three 19,500 BTU pro burners + Moisture Plus active steam injection electric oven",
@@ -1391,7 +1438,8 @@
           "caption": "4-burner pro gas cooktop & motorized M Touch display"
         }
       ],
-      "videos": []
+      "videos": [],
+      "installationType": "pro-style"
     },
     {
       "id": "frigidaire-gcfe3059bf",
@@ -1453,7 +1501,9 @@
         "physicalKnobs": true,
         "telescopicRack": false,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Most affordable ~30\" front-control range with genuine Steam Bake, Steam Roast & Air Fry",
@@ -1493,7 +1543,8 @@
           "caption": "Front knobs & Total Convection controls"
         }
       ],
-      "videos": []
+      "videos": [],
+      "installationType": "slide-in"
     },
     {
       "id": "frigidaire-gcfe3060bf",
@@ -1555,7 +1606,9 @@
         "physicalKnobs": true,
         "telescopicRack": false,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Steps up from 3059BF with larger 6.2 cu. ft. oven, Self-Clean, Bridge element & Temp Probe",
@@ -1596,7 +1649,8 @@
           "youtubeId": "76t3-ysRxbk",
           "url": "https://www.youtube.com/watch?v=76t3-ysRxbk"
         }
-      ]
+      ],
+      "installationType": "slide-in"
     },
     {
       "id": "frigidaire-gcfe3070bf",
@@ -1658,7 +1712,9 @@
         "physicalKnobs": true,
         "telescopicRack": false,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Includes 750°F Stone-Baked Pizza kit (stone, shield, peel) for 2-minute artisan pizza",
@@ -1704,7 +1760,8 @@
           "youtubeId": "ofbzYuFGwDM",
           "url": "https://www.youtube.com/watch?v=ofbzYuFGwDM"
         }
-      ]
+      ],
+      "installationType": "slide-in"
     },
     {
       "id": "frigidaire-pcfe3080af",
@@ -1766,7 +1823,9 @@
         "physicalKnobs": true,
         "telescopicRack": true,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Pro-style backlit metallic knobs, heavy handle, glide rack, and included Air Fry tray",
@@ -1806,7 +1865,8 @@
           "caption": "Heavy-duty backlit metallic knobs"
         }
       ],
-      "videos": []
+      "videos": [],
+      "installationType": "slide-in"
     },
     {
       "id": "frigidaire-pcfe3085bf",
@@ -1868,7 +1928,9 @@
         "physicalKnobs": false,
         "telescopicRack": true,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Most feature-rich radiant electric range in the catalog (Wi-Fi, color touch, Stone-Baked Pizza)",
@@ -1908,7 +1970,8 @@
           "caption": "Included Stone-Baked Pizza kit"
         }
       ],
-      "videos": []
+      "videos": [],
+      "installationType": "slide-in"
     },
     {
       "id": "kitchenaid-kseg700ess",
@@ -1970,7 +2033,9 @@
         "physicalKnobs": true,
         "telescopicRack": false,
         "sabbathMode": true,
-        "dualFuel": false
+        "dualFuel": false,
+        "trueCombiSteam": false,
+        "steamSousVide": false
       },
       "highlights": [
         "Spacious 6.4 cu. ft. Even-Heat True Convection oven with included Steam Rack",
@@ -2009,7 +2074,1473 @@
           "caption": "6.4 cu. ft. Even-Heat True Convection oven interior"
         }
       ],
+      "videos": [],
+      "installationType": "slide-in"
+    },
+    {
+      "id": "frigidaire-gcri3060bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCRI3060BF",
+      "name": "30\" Freestanding Rear-Control Induction Range with Total Convection",
+      "installationType": "freestanding",
+      "cooktopType": "induction",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 997,
+        "msrp": 1799,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Manual specifies pouring 2.5 cups of water onto the cool recessed oven floor for Steam Bake and Steam Roast modes with Total Convection."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 46.75,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 5.3
+      },
+      "cooktop": {
+        "burnerCount": 4,
+        "maxPowerValue": 3600,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,600 W",
+        "powerScore": 89,
+        "summary": "4 induction zones with 3,600 W Power Boost and Auto-Sizing Pan Detection (rear-control backguard)"
+      },
+      "specs": {
+        "convectionType": "Total Convection (True European)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Rear Backguard Knobs + Digital Touch Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": false,
+        "bridgeOrFlexZone": false,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Rare under-$1,000 freestanding rear-control 30\" induction range with genuine Steam Bake & Air Fry",
+        "5.3 cu. ft. Total Convection cavity with Steam Bake, Steam Roast, Air Sous Vide & No Preheat",
+        "Note: Confirm exact rear-backguard overall height on installation sheet before ordering"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcri3060bf",
+          "price": 997
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/frigidaire-gallery-30-in-wide-4-elements-5-3-cu-ft-freestanding-electric-induction-total-convection-range-stainless-steel/6638537"
+        },
+        {
+          "name": "Abt",
+          "url": "https://www.abt.com/Frigidaire-Gallery-Freestanding-Induction-Range-with-Air-Fry-30-Inch-in-Stainless-Steel-GCRI3060BF/p/230312.html"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcri3060bf-range-front-f889b6-1200.webp",
+          "category": "front",
+          "caption": "Front view — Freestanding Rear-Control Induction GCRI3060BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcri3060bf-range-in-use-b70ec0-1200.webp",
+          "category": "cooktop",
+          "caption": "4-zone induction cooktop in use"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcri3060bf-range-oven-interior-a5309e-1200.webp",
+          "category": "interior",
+          "caption": "5.3 cu. ft. Total Convection oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcri3060bf-range-controls-7f1395-1200.webp",
+          "category": "controls",
+          "caption": "Rear backguard control panel"
+        }
+      ],
       "videos": []
+    },
+    {
+      "id": "frigidaire-gcrg3060bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCRG3060BF",
+      "name": "30\" Freestanding Rear-Control Gas Range with Total Convection",
+      "installationType": "freestanding",
+      "cooktopType": "gas",
+      "ovenFuel": "gas",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1197,
+        "msrp": 1699,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Total Convection Steam Bake & Steam Roast modes infuse moisture from water added to the cool oven floor recess for crisp breads and tender roasts."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 46.75,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 5.1
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 18000,
+        "maxPowerUnit": "BTU",
+        "maxPowerLabel": "18,000 BTU",
+        "powerScore": 82,
+        "summary": "5 sealed gas burners up to 18,000 BTU with continuous edge-to-edge grates & integrated center griddle"
+      },
+      "specs": {
+        "convectionType": "Total Convection (True European)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Burner Knobs + Rear Backguard Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Freestanding rear-control gas range with 15+ Total Convection modes including Steam Bake & Air Fry",
+        "18,000 BTU Quick Boil burner, center cast-iron griddle, and integrated Temperature Probe",
+        "Finished sides allow standalone placement at the end of a counter or between cabinets"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcrg3060bf",
+          "price": 1197
+        },
+        {
+          "name": "Abt",
+          "url": "https://www.abt.com/Frigidaire-Gallery-30-In.-Gas-Range-with-Total-Convection-in-Smudge-Proof-Stainless-Steel-GCRG3060BF/p/199462.html"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcrg3060bf-range-front-4ae53e-1200.webp",
+          "category": "front",
+          "caption": "Front view — Freestanding Gas GCRG3060BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcrg3060bf-range-cooktop-1437fb-1200.webp",
+          "category": "cooktop",
+          "caption": "5-burner gas cooktop with continuous grates & center griddle"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcrg3060bf-range-oven-interior-71ff24-1200.webp",
+          "category": "interior",
+          "caption": "5.1 cu. ft. gas convection oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcrg3060bf-range-controls-5f6c84-1200.webp",
+          "category": "controls",
+          "caption": "Rear oven display & front burner knobs"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Frigidaire Total Convection Steam Bake & Steam Roast Demo",
+          "youtubeId": "IjTFIcyY89w",
+          "url": "https://www.youtube.com/watch?v=IjTFIcyY89w"
+        }
+      ]
+    },
+    {
+      "id": "kitchenaid-kfdd500ess",
+      "brand": "KitchenAid",
+      "model": "KFDD500ESS",
+      "name": "30\" Freestanding Double-Oven Dual Fuel Range with Steam Rack",
+      "installationType": "freestanding",
+      "cooktopType": "gas",
+      "ovenFuel": "electric",
+      "dualFuel": true,
+      "finish": "Stainless Steel",
+      "price": {
+        "street": 2697,
+        "msrp": 2999,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-tray",
+        "typeLabel": "Steam Rack (Removable 1.5-Cup Water Reservoir)",
+        "summary": "Lower electric Even-Heat True Convection oven supports KitchenAid Steam Rack (holds 1.5 cups warm water) for moisture-enhanced baking; confirm Steam Rack box inclusion with retailer."
+      },
+      "dimensions": {
+        "widthIn": 29.9375,
+        "heightIn": 47.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26.375,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.7
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 17000,
+        "maxPowerUnit": "BTU",
+        "maxPowerLabel": "17,000 BTU",
+        "powerScore": 80,
+        "summary": "5 sealed gas burners (5,000 to 17,000 BTU) with continuous cast-iron grates"
+      },
+      "specs": {
+        "convectionType": "Even-Heat True Convection (Lower Electric Oven)",
+        "drawerType": "Double Oven (No Bottom Drawer)",
+        "controlType": "Front Metallic Knobs + Rear Backguard Glass Touch Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false,
+        "steamRoast": false,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": false,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": false,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": true
+      },
+      "highlights": [
+        "Freestanding 30\" Dual Fuel Double Oven (6.7 cu. ft. combined) lets you bake two dishes at different temperatures",
+        "Gas cooktop responsiveness + precision electric convection ovens with SatinGlide rack",
+        "Note: Confirm Steam Rack accessory is included in box with your specific retailer"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/kitchenaid-kfdd500ess",
+          "price": 2697
+        },
+        {
+          "name": "KitchenAid Official",
+          "url": "https://www.kitchenaid.com/major-appliances/ranges/dual-fuel-ranges/p.KFDD500ESS.html"
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KFDD500ESS.html",
+          "price": 2999
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/kfdd500ess_68278.jpeg",
+          "category": "front",
+          "caption": "Front view — KitchenAid KFDD500ESS Double-Oven Dual Fuel"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/set-p160253-9z63c70ca6dc0285.78813089_f99ec.jpg",
+          "category": "cooktop",
+          "caption": "5-burner sealed gas cooktop & backguard controls"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/open-p160253-10z63c70c940caac4.20905286_f9fd6.jpg",
+          "category": "interior",
+          "caption": "Double electric oven cavities (6.7 cu. ft. combined)"
+        }
+      ],
+      "videos": [
+        {
+          "title": "KitchenAid KFDD500ESS Double-Oven Dual Fuel Overview",
+          "youtubeId": "NkvXPNceoV8",
+          "url": "https://www.youtube.com/watch?v=NkvXPNceoV8"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-gcre3059bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCRE3059BF",
+      "name": "30\" Freestanding Rear-Control Electric Range with Steam Bake & Air Fry",
+      "installationType": "freestanding",
+      "cooktopType": "electric",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 927,
+        "msrp": 1499,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Budget-friendly freestanding electric range with Total Convection Steam Bake & Steam Roast via water poured into the cool oven floor recess."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 46.75,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 5.3
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3200,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,200 W",
+        "powerScore": 76,
+        "summary": "5 radiant ceramic-glass zones with 3,200 W EvenTemp element & 100 W Keep Warm zone"
+      },
+      "specs": {
+        "convectionType": "Total Convection (True European)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Rear Backguard Knobs + Digital Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": false,
+        "bridgeOrFlexZone": false,
+        "selfClean": false,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Lowest-priced 30\" range in the catalog ($927) with genuine Steam Bake, Steam Roast & Air Fry",
+        "5.3 cu. ft. cavity with No Preheat, Air Sous Vide, and rear-control backguard",
+        "Uses 30-minute Steam Clean (no high-heat pyrolytic self-clean)"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcre3059bf",
+          "price": 927
+        },
+        {
+          "name": "Spencer's TV & Appliance",
+          "url": "https://www.spencerstv.com/product/frigidaire-gallery-30-stainless-steel-freestanding-rear-control-electric-range-with-airfry-gcre3059bf-2047207"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3059bf-range-lifestyle-2944bf-1200.webp",
+          "category": "front",
+          "caption": "Front & kitchen view — Freestanding Electric GCRE3059BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3059bf-range-controls-e2bf77-1200.webp",
+          "category": "cooktop",
+          "caption": "Rear backguard controls & radiant glass cooktop"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Frigidaire Gallery GCRE3059BF Freestanding Electric Review",
+          "youtubeId": "tTfHfA-Jp2U",
+          "url": "https://www.youtube.com/watch?v=tTfHfA-Jp2U"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-gcre3060bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCRE3060BF",
+      "name": "30\" Freestanding Rear-Control Electric Range with Total Convection & Probe",
+      "installationType": "freestanding",
+      "cooktopType": "electric",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1097,
+        "msrp": 1599,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Manual specifies pouring 2.5 cups of water directly onto the cool recessed oven floor for Steam Bake and Steam Roast with Total Convection."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 46.75,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 5.3
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3200,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,200 W",
+        "powerScore": 78,
+        "summary": "5 radiant ceramic-glass zones up to 3,200 W with Bridge element & Keep Warm zone"
+      },
+      "specs": {
+        "convectionType": "Total Convection (15+ Cooking Modes)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Rear Backguard Knobs + Digital Touch Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Upgrades over GCRE3059BF with Bridge element, Temperature Probe, and Self-Clean + Steam Clean",
+        "Full Total Convection suite: Steam Bake, Steam Roast, Air Fry, Air Sous Vide & Bread Proof",
+        "Classic rear-control backguard protects your backsplash and keeps knobs out of reach of kids"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcre3060bf",
+          "price": 1097
+        },
+        {
+          "name": "Warners' Stellian",
+          "url": "https://www.warnersstellian.com/product/11000/frigidaire-gcre3060bf"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3060bf-range-front-45e558-1200.webp",
+          "category": "front",
+          "caption": "Front view — Freestanding Electric GCRE3060BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3060bf-range-cooktop-41c76f-1200.webp",
+          "category": "cooktop",
+          "caption": "5-zone radiant cooktop with Bridge element"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3060bf-range-oven-interior-1363e7-1200.webp",
+          "category": "interior",
+          "caption": "5.3 cu. ft. Total Convection oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3060bf-range-controls-9957c7-1200.webp",
+          "category": "controls",
+          "caption": "Rear backguard control panel"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "frigidaire-gcre3070bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCRE3070BF",
+      "name": "30\" Freestanding Rear-Control Electric Range with Steam Bake & Stone-Baked Pizza",
+      "installationType": "freestanding",
+      "cooktopType": "electric",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1280,
+        "msrp": 1629,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Total Convection Steam Bake & Steam Roast modes via recessed oven floor water cavity, plus adds a dedicated 750°F Stone-Baked Pizza mode."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 46.75,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 5.3
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3200,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,200 W",
+        "powerScore": 78,
+        "summary": "5 radiant ceramic-glass zones up to 3,200 W with expandable elements & Keep Warm"
+      },
+      "specs": {
+        "convectionType": "Total Convection + Stone-Baked Pizza",
+        "drawerType": "Storage Drawer",
+        "controlType": "Rear Backguard Knobs + Digital Touch Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": true,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Freestanding rear-control version of the Stone-Baked Pizza + Steam Bake Gallery range",
+        "Includes high-heat pizza stone, shield & peel alongside 15+ Total Convection modes",
+        "Note: Retailers list 5.3 vs 6.2 cu. ft. capacity — confirm interior spec sheet before purchase"
+      ],
+      "retailers": [
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/GCRE3070BF.html",
+          "price": 1280
+        },
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcre3070bf"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3070bf-range-front-177292-1200.webp",
+          "category": "front",
+          "caption": "Front view — Freestanding Electric GCRE3070BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3070bf-range-cooktop-3e68e0-1200.webp",
+          "category": "cooktop",
+          "caption": "5-zone radiant glass cooktop"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3070bf-range-oven-interior-2d4144-1200.webp",
+          "category": "interior",
+          "caption": "Total Convection oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcre3070bf-range-display-b2875c-1200.webp",
+          "category": "controls",
+          "caption": "Rear backguard control display"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "wolf-csop3050test",
+      "brand": "Wolf",
+      "model": "CSOP3050TE/S/T",
+      "name": "30\" E Series Transitional Plumbed Convection Steam Oven",
+      "installationType": "built-in",
+      "cooktopType": "built-in",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Stainless Steel",
+      "price": {
+        "street": 8790,
+        "msrp": 8790,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "combi-steam-plumbed",
+        "typeLabel": "Full Combi-Steam (Plumbed Water Line & Drain)",
+        "summary": "Direct plumbed water supply (15–145 psi) and drain powers 100% pure steam, Convection Steam, Steam Slow Roast, and Gourmet modes with zero tank refilling."
+      },
+      "dimensions": {
+        "widthIn": 29.875,
+        "heightIn": 17.875,
+        "depthWithHandleIn": 24.5,
+        "depthWithoutHandleIn": 22.5,
+        "cutoutWidthIn": 28.5,
+        "cutoutDepthIn": 23,
+        "cutoutHeightIn": 17.6875,
+        "ovenCapacityCuFt": 2.4
+      },
+      "cooktop": {
+        "burnerCount": 0,
+        "maxPowerValue": 0,
+        "maxPowerUnit": "N/A",
+        "maxPowerLabel": "Pair Any 30\"",
+        "powerScore": 0,
+        "summary": "Built-in 30\" oven (no cooktop) — pair with a separate 30\" gas, electric, or induction cooktop"
+      },
+      "specs": {
+        "convectionType": "Dual Convection + Full Combi-Steam Generator",
+        "drawerType": "None (Built-In Cavity)",
+        "controlType": "Full-Color Touchscreen + Gourmet Modes",
+        "warranty": "2 Years Full / 5 Years Limited",
+        "electrical": "208/240V, 20A + Plumbed Cold Water Line & Drain",
+        "underCounterApproved": false
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": true,
+        "steamSousVide": true,
+        "steamRoast": true,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": false,
+        "selfClean": false,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": false,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Direct plumbed water supply & drain means never refilling or emptying a water tank",
+        "True 100% pure steam + combi-steam baking, roasting, proofing, reheating, and sous vide",
+        "Wolf Gourmet mode senses dish size and humidity automatically"
+      ],
+      "retailers": [
+        {
+          "name": "Sub-Zero & Wolf Official",
+          "url": "https://www.subzero-wolf.com/products/30-e-series-transitional-convection-steam-oven-plumbed-5610587/5610587",
+          "price": 8790
+        },
+        {
+          "name": "Dunmore Appliance",
+          "url": "https://www.dunmoreappliance.com/Wolf-CSOP3050TE-S-T-30-Plumbed-E-Series-Transitional-Convection-Steam-Oven",
+          "price": 8790
+        },
+        {
+          "name": "Universal Appliance",
+          "url": "https://www.universalappliances.com/product/wolf-e-series-transitional-30-stainless-steel-single-electric-wall-oven-csop3050te-s-t-1705342"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/csop3050test~-~front~view636d07dc7ba7b7.16459881_4eb7e.jpg",
+          "category": "front",
+          "caption": "Front view — Wolf CSOP3050TE/S/T Plumbed Combi-Steam"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/cso3050test~-~open~view63693b6ec24967.89535034_2809a.jpg",
+          "category": "interior",
+          "caption": "2.4 cu. ft. stainless-steel combi-steam cavity"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Wolf CSO / CSOP3050 Convection Steam Oven Walkthrough",
+          "youtubeId": "RWerX8oqx7Q",
+          "url": "https://www.youtube.com/watch?v=RWerX8oqx7Q"
+        }
+      ]
+    },
+    {
+      "id": "miele-dgc7785cts",
+      "brand": "Miele",
+      "model": "DGC 7785 CTS",
+      "name": "30\" Built-In Plumbed Combi-Steam Smart Wall Oven (M Touch)",
+      "installationType": "built-in",
+      "cooktopType": "built-in",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Clean Touch Stainless Steel",
+      "price": {
+        "street": 9299,
+        "msrp": 9299,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "combi-steam-plumbed",
+        "typeLabel": "Full Combi-Steam (Plumbed DualSteam + Auto-Drain)",
+        "summary": "Miele flagship plumbed 30\" XXL combi-steam oven with DualSteam external generator, exact 0–100% selectable humidity, pure steam, sous vide, and automatic fresh-water supply & drain."
+      },
+      "dimensions": {
+        "widthIn": 29.8125,
+        "heightIn": 23.4375,
+        "depthWithHandleIn": 23.5,
+        "depthWithoutHandleIn": 22,
+        "cutoutWidthIn": 28.5,
+        "cutoutDepthIn": 24,
+        "cutoutHeightIn": 23.3125,
+        "ovenCapacityCuFt": 2.54
+      },
+      "cooktop": {
+        "burnerCount": 0,
+        "maxPowerValue": 0,
+        "maxPowerUnit": "N/A",
+        "maxPowerLabel": "Pair Any 30\"",
+        "powerScore": 0,
+        "summary": "Built-in 30\" combi-steam oven — pair with any 30\" cooktop or stack above a conventional wall oven"
+      },
+      "specs": {
+        "convectionType": "DualSteam + True European Convection (0–100% Humidity)",
+        "drawerType": "None (Built-In Cavity)",
+        "controlType": "M Touch Full Touchscreen + Motorized Lift Panel + Miele@home",
+        "warranty": "2 Years Full",
+        "electrical": "208/240V, 20A + Plumbed Water Supply & Drain",
+        "underCounterApproved": true
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": true,
+        "steamSousVide": true,
+        "steamRoast": true,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": false,
+        "selfClean": false,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": false,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Direct-plumbed water & drain with DualSteam generator and precise 0–100% humidity control",
+        "XXL 2.54 cu. ft. stainless-steel cavity with wireless roast probe and HydroClean auto-clean",
+        "Supports full pure steam, combi baking, true steam sous vide, proofing, and crisping"
+      ],
+      "retailers": [
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/DGC7785CTS.html",
+          "price": 9299
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/dgc7785cts-1631f8c35a6cd78.61748299_efe99.jpg",
+          "category": "front",
+          "caption": "Front view — Miele DGC 7785 CTS Plumbed Combi-Steam"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/20000175130.highres631f8cbf1c2fc4.73086901_0d5d3.jpg",
+          "category": "interior",
+          "caption": "XXL stainless-steel DualSteam cavity"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "sks-skssv3001s",
+      "brand": "Signature Kitchen Suite",
+      "model": "SKSSV3001S",
+      "name": "30\" Full-Size 4.7 cu. ft. Steam-Combi Smart Wall Oven (Under-Counter OK)",
+      "installationType": "built-in",
+      "cooktopType": "built-in",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Stainless Steel",
+      "price": {
+        "street": 5199,
+        "msrp": 5199,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "combi-steam-tank",
+        "typeLabel": "Full-Size Steam-Combi + Steam Sous Vide (1 L Removable Tank)",
+        "summary": "Rare full-size 4.7 cu. ft. cavity with removable 1 L tank offering Steam-Combi (low/medium/high steam), Gourmet Steam, and True Steam Sous Vide — no plumbing required."
+      },
+      "dimensions": {
+        "widthIn": 29.75,
+        "heightIn": 29.4375,
+        "depthWithHandleIn": 27,
+        "depthWithoutHandleIn": 24.46875,
+        "cutoutWidthIn": 28.5,
+        "cutoutDepthIn": 24,
+        "cutoutHeightIn": 29.125,
+        "ovenCapacityCuFt": 4.7
+      },
+      "cooktop": {
+        "burnerCount": 0,
+        "maxPowerValue": 0,
+        "maxPowerUnit": "N/A",
+        "maxPowerLabel": "Pair Any 30\"",
+        "powerScore": 0,
+        "summary": "Approved for under-counter installation beneath select 30\" cooktops OR standard wall cabinet"
+      },
+      "specs": {
+        "convectionType": "True Convection + Steam-Combi Convection",
+        "drawerType": "None (Full-Size 4.7 cu. ft. Cavity)",
+        "controlType": "Weighted Metallic Knob + 7\" Full-Color Touchscreen + Wi-Fi",
+        "warranty": "3 Years Parts & Labor",
+        "electrical": "208/240V, 30A (No Plumbing Needed)",
+        "underCounterApproved": true
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": true,
+        "steamSousVide": true,
+        "steamRoast": true,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": false,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": true,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Full-size 4.7 cu. ft. cavity replaces a main oven AND is approved for under-counter installation under a 30\" cooktop",
+        "Combines Steam-Combi (Low/Med/High), True Steam Sous Vide, and high-heat Pyrolytic Self-Clean + Speed-Clean",
+        "Includes 2 gliding racks, temperature probe, Gourmet AI, and industry-leading 3-year warranty"
+      ],
+      "retailers": [
+        {
+          "name": "SKS Official",
+          "url": "https://www.sksappliances.com/en-us/products/cooking/wall-ovens/30-inch-single-wall-oven-steam-combi/",
+          "price": 5199
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/SKSSV3001S.html",
+          "price": 5199
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.sksappliances.com/media/images/skssv3001s-carousel-front.width-1000.format-webp.webp",
+          "category": "front",
+          "caption": "Front view — SKS SKSSV3001S 4.7 cu. ft. Steam-Combi"
+        },
+        {
+          "url": "https://www.sksappliances.com/media/images/pdp-hero-SKSSV3001S-MOBILE.width-1000.format-webp.webp",
+          "category": "interior",
+          "caption": "Steam-Combi built-in kitchen view"
+        },
+        {
+          "url": "https://www.sksappliances.com/media/images/facet-tile__lcd-touch-screen.width-1000.format-webp.webp",
+          "category": "controls",
+          "caption": "7-inch LCD touchscreen & weighted control knob"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "miele-dgc7470cts",
+      "brand": "Miele",
+      "model": "DGC 7470 CTS",
+      "name": "30\" Built-In Tank Combi-Steam Smart Wall Oven (DirectSensor)",
+      "installationType": "built-in",
+      "cooktopType": "built-in",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Clean Touch Stainless Steel",
+      "price": {
+        "street": 5499,
+        "msrp": 5499,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "combi-steam-tank",
+        "typeLabel": "Full Combi-Steam (1.4 L Removable Water Tank)",
+        "summary": "Miele DualSteam generator with a 1.4 L lift-panel water tank delivers true 100% steam, combi-convection baking with custom humidity, and true steam sous vide without plumbing."
+      },
+      "dimensions": {
+        "widthIn": 29.8125,
+        "heightIn": 23.4375,
+        "depthWithHandleIn": 23.5,
+        "depthWithoutHandleIn": 22,
+        "cutoutWidthIn": 28.5,
+        "cutoutDepthIn": 24,
+        "cutoutHeightIn": 23.3125,
+        "ovenCapacityCuFt": 2.4
+      },
+      "cooktop": {
+        "burnerCount": 0,
+        "maxPowerValue": 0,
+        "maxPowerUnit": "N/A",
+        "maxPowerLabel": "Pair Any 30\"",
+        "powerScore": 0,
+        "summary": "Built-in 30\" tank combi-steam oven — no water line required; pair with any 30\" cooktop"
+      },
+      "specs": {
+        "convectionType": "DualSteam + True European Convection",
+        "drawerType": "None (Built-In Cavity)",
+        "controlType": "DirectSensor Touch + Motorized Tank Panel + Miele@home",
+        "warranty": "2 Years Full",
+        "electrical": "208/240V, 20A (No Plumbing Needed)",
+        "underCounterApproved": true
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": true,
+        "steamSousVide": true,
+        "steamRoast": true,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": false,
+        "selfClean": false,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": false,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "True Miele DualSteam combi-steam with removable 1.4 L tank — zero plumbing installation needed",
+        "Saves ~$3,800 vs the plumbed DGC 7785 while keeping 100% pure steam, combi baking, and sous vide",
+        "2.4 cu. ft. XXL stainless interior with motorized lift-up fascia panel"
+      ],
+      "retailers": [
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/DGC7470CTS.html",
+          "price": 5499
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/dgc7470cts631f76d5a5eb41.44742478_b180e.jpg",
+          "category": "front",
+          "caption": "Front view — Miele DGC 7470 CTS Tank Combi-Steam"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/20000175123.highres631f77038ed403.12608983_9a943.jpg",
+          "category": "interior",
+          "caption": "2.4 cu. ft. XXL stainless-steel DualSteam interior"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "thermador-meds301bs",
+      "brand": "Thermador",
+      "model": "MEDS301BS",
+      "name": "30\" Masterpiece Series Steam & Convection Smart Oven (Under-Counter OK)",
+      "installationType": "built-in",
+      "cooktopType": "built-in",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Stainless Steel",
+      "price": {
+        "street": 6249,
+        "msrp": 6899,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "combi-steam-tank",
+        "typeLabel": "Full Combi-Steam (45 oz Removable Water Tank)",
+        "summary": "Largest compact combi-steam cavity (2.8 cu. ft.) with removable 45 oz tank offering distinct 100% Steam and Steam Convection modes, up to 500°F."
+      },
+      "dimensions": {
+        "widthIn": 29.75,
+        "heightIn": 25.8125,
+        "depthWithHandleIn": 24.5,
+        "depthWithoutHandleIn": 23.4375,
+        "cutoutWidthIn": 28.5,
+        "cutoutDepthIn": 23.5,
+        "cutoutHeightIn": 25.4375,
+        "ovenCapacityCuFt": 2.8
+      },
+      "cooktop": {
+        "burnerCount": 0,
+        "maxPowerValue": 0,
+        "maxPowerUnit": "N/A",
+        "maxPowerLabel": "Pair Any 30\"",
+        "powerScore": 0,
+        "summary": "Documented for under-counter OR wall installation — pair with any 30\" cooktop"
+      },
+      "specs": {
+        "convectionType": "True Convection + Steam Convection (17 Heating Modes)",
+        "drawerType": "None (Built-In Cavity)",
+        "controlType": "Full-Color TFT Touch + Home Connect Wi-Fi",
+        "warranty": "2 Years Full",
+        "electrical": "208/240V, 20A (No Plumbing Needed)",
+        "underCounterApproved": true
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": true,
+        "steamSousVide": false,
+        "steamRoast": true,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": false,
+        "selfClean": false,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": false,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Generous 2.8 cu. ft. combi-steam cavity with 3 full-extension telescopic racks & multi-point meat probe",
+        "Under-counter installation is documented in the Thermador installation guide",
+        "45 oz removable tank, 17 heating modes, EcoClean / Ecolytic walls, and Home Connect Wi-Fi"
+      ],
+      "retailers": [
+        {
+          "name": "Thermador Official",
+          "url": "https://www.thermador.com/us/en/mkt-product/ovens/steam-ovens/MEDS301BS",
+          "price": 6249
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/MEDS301BS.html",
+          "price": 6249
+        }
+      ],
+      "images": [
+        {
+          "url": "https://media3.bsh-group.com/Product_Shots/800x/MCSA02626684_i7517_1984538_MEDS301WS_01_def.webp",
+          "category": "front",
+          "caption": "Front view — Thermador Masterpiece MEDS301BS"
+        },
+        {
+          "url": "https://media3.bsh-group.com/Product_Shots/800x/26137844_MEDS301BS-Thermador-Steam-Oven-perspective-open_def.webp",
+          "category": "interior",
+          "caption": "2.8 cu. ft. combi-steam interior with telescopic racks"
+        },
+        {
+          "url": "https://media3.bsh-group.com/Product_Shots/800x/22897900_MEDS301BS_PGA2_def.webp",
+          "category": "extra",
+          "caption": "Thermador Masterpiece built-in styling"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Thermador Steam & Convection Oven Feature Demonstration",
+          "youtubeId": "LNVTTUrp3FA",
+          "url": "https://www.youtube.com/watch?v=LNVTTUrp3FA"
+        }
+      ]
+    },
+    {
+      "id": "cafe-cmb903p2ns1",
+      "brand": "Café",
+      "model": "CMB903P2NS1",
+      "name": "30\" Built-In Convection Steam Oven (Removable Tank)",
+      "installationType": "built-in",
+      "cooktopType": "built-in",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Stainless Steel",
+      "price": {
+        "street": 1599,
+        "msrp": 3555,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "combi-steam-tank",
+        "typeLabel": "Combi-Steam (Removable Water Tank)",
+        "summary": "Most affordable 30\" true combi-steam built-in oven: removable water tank powers steam cooking, convection baking, and combined steam-convection up to 445°F."
+      },
+      "dimensions": {
+        "widthIn": 29.75,
+        "heightIn": 18,
+        "depthWithHandleIn": 23,
+        "depthWithoutHandleIn": 21.5,
+        "cutoutWidthIn": 28.5,
+        "cutoutDepthIn": 23.5,
+        "cutoutHeightIn": 17.5,
+        "ovenCapacityCuFt": 1.3
+      },
+      "cooktop": {
+        "burnerCount": 0,
+        "maxPowerValue": 0,
+        "maxPowerUnit": "N/A",
+        "maxPowerLabel": "Pair Any 30\"",
+        "powerScore": 0,
+        "summary": "Compact 30\" built-in combi-steam oven — great companion oven or small-space built-in"
+      },
+      "specs": {
+        "convectionType": "True European Convection + Steam Combi",
+        "drawerType": "None (Compact Built-In)",
+        "controlType": "Glass Touch LCD Control Panel",
+        "warranty": "1 Year Limited",
+        "electrical": "208/240V, 20A (No Plumbing Needed)",
+        "underCounterApproved": true
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": true,
+        "steamSousVide": false,
+        "steamRoast": true,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": false,
+        "selfClean": false,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": false,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Most accessible entry into true 30\" tank-fed Combi-Steam cooking with included probe",
+        "Compact 1.3 cu. ft. stainless-steel cavity heats rapidly for weeknight steam-roasting and baking",
+        "No water plumbing required; fits a standard 30\" wall cabinet bay"
+      ],
+      "retailers": [
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/CMB903P2NS1.html"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/cafe~30~inch~pro~steam~oven5fe22a53b7c834.77200770_eeb82.jpg",
+          "category": "front",
+          "caption": "Front view — Café CMB903P2NS1 30\" Combi-Steam"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/interior5fe22abd4d2857.45565078_eadb3.jpg",
+          "category": "interior",
+          "caption": "1.3 cu. ft. stainless-steel steam interior"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "fisher-paykel-ob30smpsug3",
+      "brand": "Fisher & Paykel",
+      "model": "OB30SMPSUG3",
+      "name": "30\" Series 11 Minimal Steam-Assist Self-Cleaning Oven (Under-Counter OK)",
+      "installationType": "built-in",
+      "cooktopType": "built-in",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Minimal Grey Glass (Handleless)",
+      "price": {
+        "street": 7899,
+        "msrp": 7899,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-assist-tank",
+        "typeLabel": "Steam Assist (22.7 oz Tank • 3 Calibrated Steam Levels)",
+        "summary": "Full-size 4.9 cu. ft. Twin-Fan oven with a built-in 22.7 fl oz water tank delivering Low, Medium, or High calibrated steam levels for artisan bread, roasts, and Reverse Sear."
+      },
+      "dimensions": {
+        "widthIn": 29.875,
+        "heightIn": 28.6875,
+        "depthWithHandleIn": 23.4375,
+        "depthWithoutHandleIn": 23.4375,
+        "cutoutWidthIn": 28.5,
+        "cutoutDepthIn": 23.5,
+        "cutoutHeightIn": 28.03125,
+        "ovenCapacityCuFt": 4.9
+      },
+      "cooktop": {
+        "burnerCount": 0,
+        "maxPowerValue": 0,
+        "maxPowerUnit": "N/A",
+        "maxPowerLabel": "Pair Any 30\"",
+        "powerScore": 0,
+        "summary": "Permitted for under-counter (underbench) installation subject to cooktop clearances, or wall mount"
+      },
+      "specs": {
+        "convectionType": "Twin Vertical AeroTech Fans + ActiveVent Steam Assist",
+        "drawerType": "None (Full-Size 4.9 cu. ft. Cavity)",
+        "controlType": "6.8\" Color Touchscreen + SmartHQ Wi-Fi",
+        "warranty": "2 Years Parts & Labor",
+        "electrical": "208/240V, 20A (No Plumbing Needed)",
+        "underCounterApproved": true
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": false,
+        "selfClean": true,
+        "steamClean": false,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": false,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Full-size 4.9 cu. ft. handleless Minimal oven with 3 calibrated Steam Assist levels + Pyrolytic Self-Clean",
+        "Planning guide permits under-counter installation beneath a 30\" cooktop",
+        "Twin vertical convection fans, 6.8\" touchscreen, Air Fry, Reverse Sear, full-extension shelves & wired probe"
+      ],
+      "retailers": [
+        {
+          "name": "Fisher & Paykel Official",
+          "url": "https://www.fisherpaykel.com/us/cooking/ovens/minimal-ovens/30in-series-11-minimal-self-cleaning-steam-assist-oven-ob30smpsug3-84890.html",
+          "price": 7899
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/fisher-paykel-30-4-9-cu-ft-single-oven-w-steam-assist-6-8-touchscreen-self-cleaning-minimal-grey-gray/J3YZY38L8X",
+          "price": 7899
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/OB30SMPSUG3.html",
+          "price": 7899
+        }
+      ],
+      "images": [
+        {
+          "url": "https://dam.fisherpaykel.com/KZ3PKN00/at/rcjv47s9cjf7s8qkwqczcr/fp-04-OB30SMPSUG3-10-mug-us-ca-dp-00.png?height=700",
+          "category": "front",
+          "caption": "Front view — Fisher & Paykel Series 11 Minimal Steam Assist"
+        },
+        {
+          "url": "https://dam.fisherpaykel.com/KZ3PKN00/at/tzsmpjf55pjwfbc5pnv94n/fp-04-OB30SMPSUG3-11-mug-us-ca-dp-00.png?height=700",
+          "category": "interior",
+          "caption": "4.9 cu. ft. Twin-Fan Steam Assist interior with full-extension racks"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "samsung-nv51cg600ssr",
+      "brand": "Samsung",
+      "model": "NV51CG600SSR",
+      "name": "30\" Single Smart Wall Oven with Steam Cook, Air Fry & Dual Convection",
+      "installationType": "built-in",
+      "cooktopType": "built-in",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Fingerprint Resistant Stainless Steel",
+      "price": {
+        "street": 2094,
+        "msrp": 2999,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-assist-tank",
+        "typeLabel": "Steam Cook (Dedicated Water Tray / Reservoir)",
+        "summary": "Full-size 5.1 cu. ft. wall oven with Samsung Steam Cook tray delivering controlled moisture for steam-assisted baking, roasting, broiling, and Steam Proofing."
+      },
+      "dimensions": {
+        "widthIn": 29.75,
+        "heightIn": 28.8125,
+        "depthWithHandleIn": 26.5,
+        "depthWithoutHandleIn": 24.375,
+        "cutoutWidthIn": 28.5,
+        "cutoutDepthIn": 23.5,
+        "cutoutHeightIn": 27.25,
+        "ovenCapacityCuFt": 5.1
+      },
+      "cooktop": {
+        "burnerCount": 0,
+        "maxPowerValue": 0,
+        "maxPowerUnit": "N/A",
+        "maxPowerLabel": "Pair Any 30\"",
+        "powerScore": 0,
+        "summary": "Full-size 30\" single wall oven — verify under-counter clearance with installer if pairing under a cooktop"
+      },
+      "specs": {
+        "convectionType": "Dual Convection + Steam Cook",
+        "drawerType": "None (Full-Size 5.1 cu. ft. Cavity)",
+        "controlType": "7\" Digital LCD Touchscreen + SmartThings Wi-Fi",
+        "warranty": "1 Year Parts & Labor",
+        "electrical": "240V/30A or 208V/20A (No Plumbing Needed)",
+        "underCounterApproved": false
+      },
+      "features": {
+        "trueConvection": true,
+        "trueCombiSteam": false,
+        "steamSousVide": false,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": false,
+        "tempProbe": false,
+        "bridgeOrFlexZone": false,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": false,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "High-value 5.1 cu. ft. built-in smart wall oven ($2,094) with Steam Cook, Air Fry & Air Sous Vide",
+        "Includes gliding rack, 7\" LCD touchscreen, SmartThings Wi-Fi, and Self-Clean + Steam Clean",
+        "Note: Air Sous Vide uses controlled dry airflow (distinct from true steam sous vide)"
+      ],
+      "retailers": [
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/NV51CG600SSR.html",
+          "price": 2094
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/x/J3ZYG299G8",
+          "price": 2100
+        },
+        {
+          "name": "Samsung Official",
+          "url": "https://www.samsung.com/us/cooking-appliances/wall-ovens/30-single-wall-oven-with-steam-cook-in-stainless-steel-sku-nv51cg600ssraa/",
+          "price": 2999
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/nv51cg600ssr_01_stainless_steel_rcom64fa3d6f150bf4.79928390_8220e.jpg",
+          "category": "front",
+          "caption": "Front view — Samsung NV51CG600SSR Steam Cook Wall Oven"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/nv51cg600ssr_06_stainless_steel_rcom64fa3d7deacca6.24438172_95b93.jpg",
+          "category": "interior",
+          "caption": "5.1 cu. ft. Dual Convection + Steam Cook interior"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/nv51cg600ssr_07_stainless_steel_rcom64fa3d871d18b6.14222694_d0b6b.jpg",
+          "category": "controls",
+          "caption": "7-inch LCD touchscreen control panel"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Samsung 30\" Wall Oven with Steam Cook Overview",
+          "youtubeId": "w5o4x6tZO10",
+          "url": "https://www.youtube.com/watch?v=w5o4x6tZO10"
+        }
+      ]
     }
   ]
 }

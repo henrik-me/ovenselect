@@ -5,11 +5,13 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = path.resolve(__dirname, '../data/ovens.json');
 
-const VALID_COOKTOPS = new Set(['gas', 'electric', 'induction']);
+const VALID_COOKTOPS = new Set(['gas', 'electric', 'induction', 'built-in']);
+const VALID_INSTALLATION_TYPES = new Set(['slide-in', 'freestanding', 'pro-style', 'built-in']);
 const VALID_OVEN_FUELS = new Set(['gas', 'electric']);
 const VALID_STEAM_TYPES = new Set([
-  'true-steam-reservoir',
-  'steam-combi',
+  'combi-steam-plumbed',
+  'combi-steam-tank',
+  'steam-assist-tank',
   'moisture-plus',
   'steam-bake-tray',
   'steam-bake-oven-floor'
@@ -61,7 +63,8 @@ export function validateCatalog(data) {
 
   const seenIds = new Set();
   const seenModels = new Set();
-  const cooktopCounts = { gas: 0, electric: 0, induction: 0 };
+  const cooktopCounts = { gas: 0, electric: 0, induction: 0, 'built-in': 0 };
+  const installCounts = { 'slide-in': 0, freestanding: 0, 'pro-style': 0, 'built-in': 0 };
 
   for (const [idx, oven] of data.ovens.entries()) {
     const ctx = `ovens[${idx}] (${oven?.id || oven?.model || 'unknown'})`;
@@ -78,10 +81,23 @@ export function validateCatalog(data) {
       seenModels.add(oven.model);
     }
 
+    if (!VALID_INSTALLATION_TYPES.has(oven.installationType)) {
+      errors.push(`${ctx}: invalid installationType "${oven.installationType}"`);
+    } else {
+      installCounts[oven.installationType]++;
+    }
+
     if (!VALID_COOKTOPS.has(oven.cooktopType)) {
       errors.push(`${ctx}: invalid cooktopType "${oven.cooktopType}"`);
     } else {
       cooktopCounts[oven.cooktopType]++;
+    }
+
+    if (oven.installationType === 'built-in' && oven.cooktopType !== 'built-in') {
+      errors.push(`${ctx}: built-in ovens must use cooktopType "built-in"`);
+    }
+    if (oven.installationType !== 'built-in' && oven.cooktopType === 'built-in') {
+      errors.push(`${ctx}: range installationType "${oven.installationType}" cannot use cooktopType "built-in"`);
     }
 
     if (!VALID_OVEN_FUELS.has(oven.ovenFuel)) {
@@ -100,10 +116,10 @@ export function validateCatalog(data) {
     if (!d || typeof d.widthIn !== 'number' || typeof d.ovenCapacityCuFt !== 'number') {
       errors.push(`${ctx}: missing dimensions.widthIn or ovenCapacityCuFt`);
     } else {
-      if (d.widthIn < 29.0 || d.widthIn > 30.75) {
-        errors.push(`${ctx}: widthIn ${d.widthIn}" is outside ~30" slide-in scope (29.0–30.75")`);
+      if (d.widthIn < 28.0 || d.widthIn > 30.75) {
+        errors.push(`${ctx}: widthIn ${d.widthIn}" is outside ~30" scope (28.0–30.75")`);
       }
-      if (d.ovenCapacityCuFt < 3.0 || d.ovenCapacityCuFt > 8.0) {
+      if (d.ovenCapacityCuFt < 1.0 || d.ovenCapacityCuFt > 8.0) {
         warnings.push(`${ctx}: unusual ovenCapacityCuFt (${d.ovenCapacityCuFt})`);
       }
     }
@@ -138,7 +154,7 @@ export function validateCatalog(data) {
     }
 
     if (!Array.isArray(oven.images) || oven.images.length < 2) {
-      errors.push(`${ctx}: should include at least 2 images (oven + cooktop)`);
+      errors.push(`${ctx}: should include at least 2 images`);
     } else {
       const cats = new Set();
       for (const img of oven.images) {
@@ -151,7 +167,9 @@ export function validateCatalog(data) {
         cats.add(img.category);
       }
       if (!cats.has('front')) warnings.push(`${ctx}: missing "front" image category`);
-      if (!cats.has('cooktop')) warnings.push(`${ctx}: missing "cooktop" image category`);
+      if (oven.installationType !== 'built-in' && !cats.has('cooktop')) {
+        warnings.push(`${ctx}: missing "cooktop" image category`);
+      }
     }
 
     if (oven.videos) {
@@ -167,13 +185,13 @@ export function validateCatalog(data) {
     }
   }
 
-  for (const type of VALID_COOKTOPS) {
+  for (const type of ['gas', 'electric', 'induction']) {
     if (cooktopCounts[type] === 0) {
       warnings.push(`No models found for cooktopType "${type}"`);
     }
   }
 
-  return { errors, warnings, counts: cooktopCounts, total: data.ovens.length };
+  return { errors, warnings, counts: cooktopCounts, installCounts, total: data.ovens.length };
 }
 
 async function checkUrl(url, expectImage = false) {
@@ -247,9 +265,11 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
 
   const data = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
-  const { errors, warnings, counts, total } = validateCatalog(data);
+  const { errors, warnings, counts, installCounts, total } = validateCatalog(data);
 
-  console.log(`Validated ${total} ovens (Gas: ${counts.gas}, Electric: ${counts.electric}, Induction: ${counts.induction})`);
+  console.log(
+    `Validated ${total} ovens — Ranges (Gas: ${counts.gas}, Electric: ${counts.electric}, Induction: ${counts.induction}) | Install (Slide-In: ${installCounts['slide-in']}, Freestanding: ${installCounts.freestanding}, Pro-Style: ${installCounts['pro-style']}, Built-In: ${installCounts['built-in']})`
+  );
 
   if (warnings.length) {
     console.warn('\nWarnings:');

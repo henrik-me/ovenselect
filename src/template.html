@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Compare ~30-inch slide-in ranges with steam bake functionality across gas, electric, and induction cooktops.">
+  <title>{{TITLE}}</title>
+  <style>
+{{STYLES}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <div class="brand-title-row">
+          <span class="brand-mark" aria-hidden="true">♨</span>
+          <h1>OvenSelect</h1>
+          <span class="scope-pill">~30" Slide-In • Steam Bake</span>
+        </div>
+        <p class="brand-subtitle">Compare 30" slide-in ranges with verified steam baking across gas, electric, and induction cooktops.</p>
+      </div>
+      <div class="header-meta">
+        <span class="meta-chip" id="catalog-count-chip">{{TOTAL_COUNT}} verified models</span>
+        <span class="meta-chip">Updated {{LAST_UPDATED}}</span>
+        <button type="button" class="btn btn-ghost btn-sm js-only" id="btn-export-notes" title="Export saved favorites &amp; notes">Export Notes</button>
+      </div>
+    </div>
+
+    <div class="cooktop-bar js-only" role="region" aria-label="Cooktop type selector">
+      <div class="cooktop-bar-inner">
+        <div class="cooktop-segmented" role="group" aria-label="Filter by cooktop type" id="cooktop-tabs">
+          <button type="button" class="cooktop-tab active" data-cooktop="all">
+            <span>All Cooktops</span>
+            <span class="tab-count" data-count-for="all">{{TOTAL_COUNT}}</span>
+          </button>
+          <button type="button" class="cooktop-tab" data-cooktop="induction">
+            <span class="dot dot-induction"></span>
+            <span>Induction</span>
+            <span class="tab-count" data-count-for="induction">{{COUNT_INDUCTION}}</span>
+          </button>
+          <button type="button" class="cooktop-tab" data-cooktop="gas">
+            <span class="dot dot-gas"></span>
+            <span>Gas &amp; Dual Fuel</span>
+            <span class="tab-count" data-count-for="gas">{{COUNT_GAS}}</span>
+          </button>
+          <button type="button" class="cooktop-tab" data-cooktop="electric">
+            <span class="dot dot-electric"></span>
+            <span>Electric</span>
+            <span class="tab-count" data-count-for="electric">{{COUNT_ELECTRIC}}</span>
+          </button>
+        </div>
+
+        <div class="toolbar-quick-actions">
+          <button type="button" class="btn btn-secondary btn-filter-drawer" id="btn-open-filters" aria-expanded="false" aria-controls="filter-sidebar">
+            <span>Filters</span>
+            <span class="badge-pill" id="mobile-filter-badge" hidden>0</span>
+          </button>
+          <button type="button" class="btn btn-secondary" id="btn-favorites-only" aria-pressed="false">
+            <span aria-hidden="true">♡</span>
+            <span>Saved (<span id="saved-count">0</span>)</span>
+          </button>
+          <div class="view-toggle" role="group" aria-label="View mode">
+            <button type="button" class="view-btn active" data-view="cards" aria-pressed="true">Cards</button>
+            <button type="button" class="view-btn" data-view="table" aria-pressed="false">Table</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="noscript-banner">
+      <strong>Static Preview Mode:</strong> JavaScript is disabled in this viewer (for example, inside an email attachment preview). All ovens, specs, dimensions, photos, and buy links are shown below. Open the hosted GitHub Pages link or open this file in a desktop browser for interactive filtering, sorting, and side-by-side comparison.
+    </div>
+  </noscript>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+  <div class="app-layout">
+    <aside class="filter-sidebar js-only" id="filter-sidebar" aria-label="Filters">
+      <div class="sidebar-header">
+        <h2>Filters</h2>
+        <div class="sidebar-header-actions">
+          <button type="button" class="btn-link" id="btn-reset-filters">Reset all</button>
+          <button type="button" class="btn-icon close-drawer-btn" id="btn-close-filters" aria-label="Close filters">✕</button>
+        </div>
+      </div>
+
+      <div class="sidebar-scroll">
+        <div class="filter-group">
+          <label class="filter-label" for="search-input">Search</label>
+          <input type="search" id="search-input" class="text-input" placeholder="Brand, model, steam, air fry..." autocomplete="off">
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label-row">
+            <span class="filter-label">Price Range (USD)</span>
+            <span class="filter-hint" id="price-range-display">Any</span>
+          </div>
+          <div class="range-pair">
+            <label class="mini-field">
+              <span>Min $</span>
+              <input type="number" id="price-min" class="text-input" min="0" step="100" placeholder="Min">
+            </label>
+            <label class="mini-field">
+              <span>Max $</span>
+              <input type="number" id="price-max" class="text-input" min="0" step="100" placeholder="Max">
+            </label>
+          </div>
+          <div class="preset-chips" id="price-presets">
+            <button type="button" class="chip-btn" data-max-price="2200">Under $2,200</button>
+            <button type="button" class="chip-btn" data-max-price="3200">Under $3,200</button>
+            <button type="button" class="chip-btn" data-max-price="4500">Under $4,500</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Steam Bake Type</span>
+          <div class="checkbox-list" id="filter-steam-types"></div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Dimensions &amp; Capacity</span>
+          <div class="range-pair">
+            <label class="mini-field">
+              <span>Max Width (in)</span>
+              <input type="number" id="max-width" class="text-input" min="29" max="31" step="0.125" placeholder="30.25">
+            </label>
+            <label class="mini-field">
+              <span>Min Cu. Ft.</span>
+              <input type="number" id="min-capacity" class="text-input" min="3" max="7.5" step="0.1" placeholder="e.g. 5.5">
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Brand</span>
+          <div class="checkbox-list" id="filter-brands"></div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label-row">
+            <span class="filter-label">Features</span>
+            <span class="filter-hint">Match ALL selected</span>
+          </div>
+          <div id="filter-features"></div>
+        </div>
+
+        <div class="filter-group">
+          <label class="checkbox-item">
+            <input type="checkbox" id="filter-has-video">
+            <span>Has Video Walkthrough / Review</span>
+          </label>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="results-bar js-only">
+        <div class="results-summary">
+          <span id="results-count">Showing {{TOTAL_COUNT}} of {{TOTAL_COUNT}} ranges</span>
+          <div class="active-chips" id="active-filter-chips"></div>
+        </div>
+
+        <div class="sort-controls">
+          <label for="sort-select" class="sort-label">Sort by</label>
+          <select id="sort-select" class="select-input">
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="capacity-desc">Oven Capacity: Largest First</option>
+            <option value="features-desc">Feature Count: Most First</option>
+            <option value="power-desc">Max Burner Power: Highest First</option>
+            <option value="burners-desc">Burner Count: Most First</option>
+            <option value="width-asc">Width: Narrowest First</option>
+            <option value="steam-rank">Steam Bake Type (True Steam First)</option>
+            <option value="brand-asc">Brand &amp; Model (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <section id="cards-view" aria-label="Oven cards">
+        <div class="cards-grid" id="cards-grid">
+{{PRERENDERED_CARDS}}
+        </div>
+      </section>
+
+      <section id="table-view" class="table-view" hidden aria-label="Sortable comparison table">
+        <div class="table-scroll">
+          <table class="spec-table" id="spec-table">
+            <thead id="spec-table-head"></thead>
+            <tbody id="spec-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <h3>No ranges match your current filters</h3>
+        <p>Try widening the price range, switching cooktop types, or clearing a few feature filters.</p>
+        <button type="button" class="btn btn-primary" id="btn-empty-reset">Reset Filters</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- Sticky comparison tray -->
+  <div class="compare-tray js-only" id="compare-tray" hidden role="region" aria-label="Selected ranges to compare">
+    <div class="compare-tray-inner">
+      <div class="compare-tray-items" id="compare-tray-items"></div>
+      <div class="compare-tray-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-clear-compare">Clear</button>
+        <button type="button" class="btn btn-primary" id="btn-open-compare">Compare (<span id="compare-count">0</span>)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Side-by-side comparison modal -->
+  <div class="modal-overlay" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+    <div class="modal-panel modal-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="compare-modal-title">Side-by-Side Comparison</h2>
+          <p class="modal-subtitle">Lowest price, largest capacity, highest power, and most features are highlighted.</p>
+        </div>
+        <div class="modal-header-controls">
+          <label class="toggle-pill">
+            <input type="checkbox" id="toggle-diff-only">
+            <span>Show differences only</span>
+          </label>
+          <button type="button" class="btn-icon" data-close-modal="compare-modal" aria-label="Close comparison">✕</button>
+        </div>
+      </div>
+      <div class="modal-body compare-matrix-wrap" id="compare-matrix-body"></div>
+    </div>
+  </div>
+
+  <!-- Detail & Media lightbox modal -->
+  <div class="modal-overlay" id="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="detail-modal-title">
+    <div class="modal-panel modal-detail">
+      <div class="modal-header">
+        <div>
+          <span class="detail-eyebrow" id="detail-eyebrow"></span>
+          <h2 id="detail-modal-title"></h2>
+        </div>
+        <button type="button" class="btn-icon" data-close-modal="detail-modal" aria-label="Close details">✕</button>
+      </div>
+      <div class="modal-body" id="detail-modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>OvenSelect</strong> — Standalone comparison guide for ~30" slide-in ranges with steam bake. Prices and availability fluctuate; always verify final specs and cutout measurements on the retailer or manufacturer spec sheet before ordering.</p>
+    </div>
+  </footer>
+
+  <script id="catalog-data" type="application/json">{{CATALOG_JSON}}</script>
+  <script>
+{{SCRIPT}}
+  </script>
+</body>
+</html>

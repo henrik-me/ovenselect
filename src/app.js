@@ -420,6 +420,9 @@
           <button type="button" class="btn btn-secondary" data-open-detail="${esc(oven.id)}">
             Details, Photos &amp; Specs
           </button>
+          <button type="button" class="btn btn-secondary card-share-btn" data-share-oven="${esc(oven.id)}" title="Copy direct link to ${esc(oven.brand + ' ' + oven.model)}" aria-label="Copy link to ${esc(oven.brand + ' ' + oven.model)}">
+            🔗
+          </button>
         </div>
       </div>
     </article>`;
@@ -956,15 +959,170 @@
     }
   }
 
+  function findOvenByKey(key) {
+    if (!key) return null;
+    const norm = String(key).trim().toLowerCase();
+    return (
+      OVENS.find((o) => o.id.toLowerCase() === norm) ||
+      OVENS.find((o) => o.model.toLowerCase() === norm) ||
+      OVENS.find((o) => o.model.replace(/[\s/-]+/g, '').toLowerCase() === norm.replace(/[\s/-]+/g, '')) ||
+      null
+    );
+  }
+
+  function buildShareUrl(paramsObj) {
+    const params = new URLSearchParams();
+    for (const [k, v] of Object.entries(paramsObj)) {
+      if (v !== undefined && v !== null && v !== '') params.set(k, String(v));
+    }
+    const qs = params.toString();
+    const base = window.location.href.split(/[?#]/)[0];
+    if (!qs) return base;
+    if (window.location.protocol === 'file:') {
+      return `${base}#${qs}`;
+    }
+    return `${base}?${qs}`;
+  }
+
+  function syncUrlState(paramsObj) {
+    try {
+      const nextUrl = buildShareUrl(paramsObj || {});
+      window.history.replaceState(null, '', nextUrl);
+    } catch {
+      // Ignore history API restrictions in sandboxed viewers
+    }
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = $('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.hidden = true;
+    }, 2800);
+  }
+
+  async function copyShareUrl(url, label) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(url);
+        showToast(`✓ Copied ${label}`);
+        return;
+      }
+    } catch {
+      // Fallback below
+    }
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      if (ok) {
+        showToast(`✓ Copied ${label}`);
+        return;
+      }
+    } catch {
+      // Final fallback below
+    }
+    window.prompt('Copy this shareable link:', url);
+  }
+
+  function getCompareShareUrl() {
+    if (state.compareIds.length === 1) {
+      return buildShareUrl({ oven: state.compareIds[0] });
+    }
+    return buildShareUrl({
+      compare: state.compareIds.join(','),
+      ...(state.diffOnly ? { diff: '1' } : {})
+    });
+  }
+
+  function applyInitialDeepLink() {
+    const rawSearch = window.location.search ? window.location.search.slice(1) : '';
+    const rawHash = window.location.hash ? window.location.hash.slice(1) : '';
+    const params = new URLSearchParams(rawSearch || rawHash);
+
+    const compareParam = params.get('compare');
+    const ovenParam = params.get('oven');
+    const diffParam = params.get('diff');
+
+    if (diffParam === '1' || diffParam === 'true') {
+      state.diffOnly = true;
+      const diffEl = $('toggle-diff-only');
+      if (diffEl) diffEl.checked = true;
+    }
+
+    if (compareParam) {
+      const ids = [];
+      for (const token of compareParam.split(',')) {
+        const found = findOvenByKey(token);
+        if (found && !ids.includes(found.id) && ids.length < 6) {
+          ids.push(found.id);
+          if (found.installationType === 'built-in') {
+            state.installTypes.add('built-in');
+          }
+        }
+      }
+      if (ids.length >= 2) {
+        state.compareIds = ids;
+        syncSidebarInputs();
+        renderAll();
+        renderCompareModal();
+        openModal('compare-modal');
+        return;
+      }
+      if (ids.length === 1) {
+        syncSidebarInputs();
+        renderAll();
+        renderDetailModal(ids[0]);
+        return;
+      }
+    }
+
+    if (ovenParam) {
+      const found = findOvenByKey(ovenParam);
+      if (found) {
+        if (found.installationType === 'built-in') {
+          state.installTypes.add('built-in');
+          syncSidebarInputs();
+          renderAll();
+        }
+        renderDetailModal(found.id);
+      }
+    }
+  }
+
   function openModal(id) {
     $(id).hidden = false;
     document.body.classList.add('modal-open');
+    if (id === 'detail-modal' && state.activeDetailId) {
+      syncUrlState({ oven: state.activeDetailId });
+    } else if (id === 'compare-modal' && state.compareIds.length >= 2) {
+      syncUrlState({
+        compare: state.compareIds.join(','),
+        ...(state.diffOnly ? { diff: '1' } : {})
+      });
+    }
   }
 
   function closeModal(id) {
     $(id).hidden = true;
     if ($('compare-modal').hidden && $('detail-modal').hidden) {
       document.body.classList.remove('modal-open');
+      syncUrlState({});
+    } else if (!$('compare-modal').hidden && state.compareIds.length >= 2) {
+      syncUrlState({
+        compare: state.compareIds.join(','),
+        ...(state.diffOnly ? { diff: '1' } : {})
+      });
     }
   }
 
@@ -1223,6 +1381,19 @@
     });
 
     // Compare tray buttons
+    $('btn-share-compare-tray').addEventListener('click', () => {
+      if (state.compareIds.length === 0) return;
+      copyShareUrl(getCompareShareUrl(), `link to ${state.compareIds.length} compared oven${state.compareIds.length > 1 ? 's' : ''}`);
+    });
+    $('btn-share-compare-modal').addEventListener('click', () => {
+      if (state.compareIds.length === 0) return;
+      copyShareUrl(getCompareShareUrl(), `comparison link (${state.compareIds.length} ovens)`);
+    });
+    $('btn-share-detail-modal').addEventListener('click', () => {
+      if (!state.activeDetailId) return;
+      const o = OVENS.find((x) => x.id === state.activeDetailId);
+      copyShareUrl(buildShareUrl({ oven: state.activeDetailId }), o ? `link to ${o.brand} ${o.model}` : 'oven link');
+    });
     $('btn-clear-compare').addEventListener('click', () => {
       state.compareIds = [];
       renderAll();
@@ -1234,6 +1405,12 @@
     $('toggle-diff-only').addEventListener('change', (e) => {
       state.diffOnly = e.target.checked;
       renderCompareModal();
+      if (!$('compare-modal').hidden && state.compareIds.length >= 2) {
+        syncUrlState({
+          compare: state.compareIds.join(','),
+          ...(state.diffOnly ? { diff: '1' } : {})
+        });
+      }
     });
 
     // Delegated clicks across cards, table, modals, tray
@@ -1286,6 +1463,14 @@
         return;
       }
 
+      const shareOvenBtn = e.target.closest('[data-share-oven]');
+      if (shareOvenBtn) {
+        const id = shareOvenBtn.dataset.shareOven;
+        const o = OVENS.find((x) => x.id === id);
+        copyShareUrl(buildShareUrl({ oven: id }), o ? `link to ${o.brand} ${o.model}` : 'oven link');
+        return;
+      }
+
       const openDetailBtn = e.target.closest('[data-open-detail]');
       if (openDetailBtn) {
         if (openDetailBtn.tagName === 'A') e.preventDefault();
@@ -1329,4 +1514,5 @@
   buildSidebarFilters();
   wireEvents();
   renderAll();
+  applyInitialDeepLink();
 })();

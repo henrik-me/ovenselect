@@ -224,6 +224,7 @@
     <div class="compare-tray-inner">
       <div class="compare-tray-items" id="compare-tray-items"></div>
       <div class="compare-tray-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-share-compare-tray" title="Copy a shareable link to this comparison">Copy Link</button>
         <button type="button" class="btn btn-ghost btn-sm" id="btn-clear-compare">Clear</button>
         <button type="button" class="btn btn-primary" id="btn-open-compare">Compare (<span id="compare-count">0</span>)</button>
       </div>
@@ -239,6 +240,7 @@
           <p class="modal-subtitle">Lowest price, largest capacity, highest power, and most features are highlighted.</p>
         </div>
         <div class="modal-header-controls">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-share-compare-modal" title="Copy a shareable link to open this side-by-side comparison on any device">Copy Comparison Link</button>
           <label class="toggle-pill">
             <input type="checkbox" id="toggle-diff-only">
             <span>Show differences only</span>
@@ -258,11 +260,16 @@
           <span class="detail-eyebrow" id="detail-eyebrow"></span>
           <h2 id="detail-modal-title"></h2>
         </div>
-        <button type="button" class="btn-icon" data-close-modal="detail-modal" aria-label="Close details">✕</button>
+        <div class="modal-header-controls">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-share-detail-modal" title="Copy a direct link to this oven">Copy Link</button>
+          <button type="button" class="btn-icon" data-close-modal="detail-modal" aria-label="Close details">✕</button>
+        </div>
       </div>
       <div class="modal-body" id="detail-modal-body"></div>
     </div>
   </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <footer class="site-footer">
     <div class="footer-inner">

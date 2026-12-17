@@ -78,4 +78,10 @@ test('standalone HTML build compiles cleanly with default built-in exclusion and
     scripts[0][1].includes("DEFAULT_INSTALL_TYPES = ['slide-in', 'freestanding', 'pro-style']"),
     'Default install types should exclude built-in'
   );
+
+  // Shareable deep-linking controls & logic included
+  assert.ok(html.includes('id="btn-share-compare-tray"'), 'Expected tray Copy Link button');
+  assert.ok(html.includes('id="btn-share-compare-modal"'), 'Expected comparison modal Copy Comparison Link button');
+  assert.ok(html.includes('id="btn-share-detail-modal"'), 'Expected detail modal Copy Link button');
+  assert.ok(scripts[0][1].includes('applyInitialDeepLink()'), 'Expected deep-link bootstrap on page load');
 });

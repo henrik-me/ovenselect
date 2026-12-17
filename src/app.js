@@ -331,12 +331,12 @@
         : '';
 
     const retailerHtml = (oven.retailers || [])
-      .slice(0, 4)
+      .slice(0, 6)
       .map(
         (r) => `
-      <a class="retailer-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">
+      <a class="retailer-link ${typeof r.price === 'number' ? 'has-price' : ''}" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">
         <span>${esc(r.name)}</span>
-        ${typeof r.price === 'number' ? `<span>(${fmtPrice(r.price)})</span>` : ''}
+        ${typeof r.price === 'number' ? `<strong class="retailer-price">${fmtPrice(r.price)}</strong>` : ''}
         <span aria-hidden="true">↗</span>
       </a>`
       )
@@ -484,7 +484,17 @@
           <td>${o.features.airFry ? '<span class="check-yes">✓</span>' : '<span class="check-no">—</span>'}</td>
           <td>${o.features.tempProbe ? '<span class="check-yes">✓</span>' : '<span class="check-no">—</span>'}</td>
           <td>${o.features.wifiSmart ? '<span class="check-yes">✓</span>' : '<span class="check-no">—</span>'}</td>
-          <td>${firstRetailer ? `<a class="retailer-link" href="${esc(firstRetailer.url)}" target="_blank" rel="noopener noreferrer">${esc(firstRetailer.name)} ↗</a>` : '—'}</td>
+          <td>${
+            o.retailers && o.retailers.length
+              ? `<div style="display:flex;flex-wrap:wrap;gap:4px;min-width:160px">${o.retailers
+                  .slice(0, 3)
+                  .map(
+                    (r) =>
+                      `<a class="retailer-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.name)}${typeof r.price === 'number' ? ' <strong class="retailer-price">' + fmtPrice(r.price) + '</strong>' : ''} ↗</a>`
+                  )
+                  .join('')}</div>`
+              : '—'
+          }</td>
         </tr>`;
       })
       .join('');
@@ -710,10 +720,13 @@
         title: 'Where to Buy',
         rows: [
           {
-            label: 'Retailer Links',
+            label: 'Retailer Links & Prices',
             vals: selected.map((o) =>
               `<div style="display:flex;flex-wrap:wrap;gap:6px">${(o.retailers || [])
-                .map((r) => `<a class="retailer-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.name)} ↗</a>`)
+                .map(
+                  (r) =>
+                    `<a class="retailer-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.name)}${typeof r.price === 'number' ? ' <strong class="retailer-price">' + fmtPrice(r.price) + '</strong>' : ''} ↗</a>`
+                )
                 .join('')}</div>`
             ),
             raw: selected.map((o) => o.id)

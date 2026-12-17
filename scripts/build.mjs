@@ -128,7 +128,7 @@ function prerenderCards(catalog) {
             ${oven.retailers
               .map(
                 (r) =>
-                  `<a class="retailer-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.name)} ↗</a>`
+                  `<a class="retailer-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.name)}${typeof r.price === 'number' ? ' <strong class="retailer-price">' + fmtPrice(r.price) + '</strong>' : ''} ↗</a>`
               )
               .join('')}
           </div>

@@ -199,17 +199,35 @@
       ],
       "retailers": [
         {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-6-2-cu-ft-5-Burner-Element-Slide-In-Induction-Range-w-Total-Convection-Air-Fry-SmudgeProof-Stainless-GCFI3060BF/325645579",
+          "price": 1399
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-30-in-5-Elements-Self-cleaning-and-Steam-Cleaning-Air-Fry-Convection-Oven-Slide-in-Induction-Range-Smudge-proof-Stainless-Steel/5014449457"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/p/6549699",
+          "price": 1399.99
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/Frigidaire-GCFI3060BF-Slide-Electric-Induction/dp/B0CJ89RSWV"
+        },
+        {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfi3060bf",
           "price": 1397
         },
         {
-          "name": "Ferguson Home",
-          "url": "https://www.fergusonhome.com/frigidaire-gcfi3060b/s1930843"
-        },
-        {
           "name": "Appliance Palace",
           "url": "https://appliancepalace.com/products/frigidaire-gcfi3060bf.html"
+        },
+        {
+          "name": "Ferguson Home",
+          "url": "https://www.fergusonhome.com/frigidaire-gcfi3060b/s1930843"
         }
       ],
       "images": [
@@ -313,6 +331,23 @@
         "5-zone induction cooktop with Bridge element and temperature probe"
       ],
       "retailers": [
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-5-Element-Slide-In-Induction-Range-in-Smudge-Proof-Stainless-Steel-with-Stone-Baked-Pizza-GCFI3070BF/335976302",
+          "price": 1599
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-30in-Front-Control-Induction-Range-with-Stone-Baked-Pizza/5016151873"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/frigidaire-gallery-26-in-wide-5-elements-6-2-cu-ft-slide-in-electric-induction-range-with-stone-baked-pizza-and-15-ways-to-cook-stainless-steel/J3GWLTCQ2J/sku/10936217"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/Frigidaire-GCFI3070BF-Induction-Convection-Smudge-Proof/dp/B0FTGDNQTP"
+        },
         {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfi3070bf",
@@ -425,6 +460,23 @@
       ],
       "retailers": [
         {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Professional-30-in-5-Element-Slide-In-Induction-Range-in-Stainless-Steel-with-Air-Fry-and-Total-Convection-PCFI3080AF/329740753",
+          "price": 1999
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Professional-30-in-5-Burners-6-2-cu-ft-Self-Steam-Cleaning-Air-Fry-Convection-Oven-Slide-in-Single-Induction-Range-Smudge-proof-Stainless-Steel/5015686231"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/frigidaire-professional-30-in-wide-5-elements-6-2-cu-ft-slide-in-induction-range-with-total-convection-stainless-steel/6583469"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/Frigidaire-Professional-Induction-Convection-PCFI3080AF/dp/B0DWJ3GKRP"
+        },
+        {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfi3080af",
           "price": 1997
@@ -536,6 +588,19 @@
       ],
       "retailers": [
         {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Professional-30-in-5-Elements-Slide-In-Induction-Range-in-Stainless-Steel-with-Stone-Baked-Pizza-PCFI3085BF/344174033",
+          "price": 2299
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-30-Induction-Range-with-Stone-Baked-Pizza/5022551224"
+        },
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfi3085bf"
+        },
+        {
           "name": "US Appliance",
           "url": "https://www.us-appliance.com/frigidaire-professional-pcfi3085bf-30-induction-range-with-stone-baked-pizza-smudgeproof-stainless-steel.html",
           "price": 2293
@@ -543,10 +608,6 @@
         {
           "name": "Warners' Stellian",
           "url": "https://www.warnersstellian.com/product/11026/frigidaire-pcfi3085bf"
-        },
-        {
-          "name": "Rochester Appliance",
-          "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfi3085bf"
         }
       ],
       "images": [
@@ -646,7 +707,17 @@
       "retailers": [
         {
           "name": "Home Depot",
-          "url": "https://www.homedepot.com/p/KitchenAid-30-Inch-4-Burner-Element-Induction-Slide-In-Convection-Range-with-Air-Fry-KSIS730PSS/325746160"
+          "url": "https://www.homedepot.com/p/KitchenAid-30-Inch-4-Burner-Element-Induction-Slide-In-Convection-Range-with-Air-Fry-KSIS730PSS/325746160",
+          "price": 3699
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/KitchenAid-KitchenAid-30-Inch-4-Element-Induction-Slide-In-Convection-Range-with-Air-Fry/5014749949"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/kitchenaid-6-4-cu-ft-slide-in-electric-induction-convection-range-with-air-fry-stainless-steel/6549509",
+          "price": 3329.99
         },
         {
           "name": "Costco",
@@ -758,6 +829,11 @@
       ],
       "retailers": [
         {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/miele-30-in-wide-4-elements-hr-1622-3-i-stainless-steel/6503327",
+          "price": 10299
+        },
+        {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/HR16223I.html",
           "price": 10299
@@ -864,13 +940,21 @@
       ],
       "retailers": [
         {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-6-cu-ft-5-Burner-Slide-In-Gas-Range-with-Total-Convection-and-Air-Fry-Smudge-Proof-Stainless-Steel-GCFG3060BF/341304665"
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-30-in-5-burners-6-cu-ft-Air-Fry-Convection-Oven-Slide-In-Natural-Gas-Range-Fingerprint-Resistant-Stainless-Steel/5018715099"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/site/frigidaire-gallery-6-0-cu-ft-slide-in-gas-total-convection-range-stainless-steel/10207784.p"
+        },
+        {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfg3060bf",
           "price": 1497
-        },
-        {
-          "name": "Home Depot",
-          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-6-cu-ft-5-Burner-Slide-In-Gas-Range-with-Total-Convection-and-Air-Fry-Smudge-Proof-Stainless-Steel-GCFG3060BF/341304665"
         }
       ],
       "images": [
@@ -914,7 +998,7 @@
       "dualFuel": false,
       "finish": "Smudge-Proof Stainless Steel",
       "price": {
-        "street": 1597,
+        "street": 1499,
         "msrp": 2699,
         "checkedAt": "2026-12-16"
       },
@@ -975,13 +1059,22 @@
       ],
       "retailers": [
         {
-          "name": "Rochester Appliance",
-          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfg3070bf",
-          "price": 1597
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-5-Burner-Slide-In-Gas-Range-in-Smudge-Proof-Stainless-Steel-with-Stone-Baked-Pizza-GCFG3070BF/341304666",
+          "price": 1499
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/frigidaire-gallery-stone-baked-pizza-30-in-5-burners-6-cu-ft-air-fry-convection-oven-slide-in-electric-gas-range-smudge-proof-stainless-steel/5018666831"
         },
         {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/GCFG3070BF.html"
+        },
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfg3070bf",
+          "price": 1597
         }
       ],
       "images": [
@@ -1079,6 +1172,15 @@
         "Steam Bake, Steam Roast, Air Fry, Dehydrate, and No Preheat"
       ],
       "retailers": [
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Professional-30-in-6-Burner-Slide-In-Gas-Range-in-Stainless-Steel-with-Air-Fry-and-Total-Convection-PCFG3080AF/341304669",
+          "price": 1799
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Professional-30-in-6-burners-6-cu-ft-Air-Fry-Convection-Oven-Slide-In-Natural-Gas-Range-Smudge-Proof-Stainless-Steel/5019191889"
+        },
         {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfg3080af",
@@ -1191,13 +1293,17 @@
       ],
       "retailers": [
         {
-          "name": "AJ Madison",
-          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KSGG700ESS.html"
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/KitchenAid-5-8-cu-ft-Slide-In-Gas-Range-with-Self-Cleaning-Convection-Oven-in-Stainless-Steel-KSGG700ESS/205898296",
+          "price": 2338
         },
         {
-          "name": "Home Depot",
-          "url": "https://www.homedepot.com/b/Appliances-Ranges/KitchenAid/Griddle/Slide-In/N-5yc1vZc3o9ZueZ1z127ecZ1z1wfxs",
-          "price": 2338
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/KitchenAid-5-Burners-5-8-cu-ft-Self-Cleaning-Convection-Slide-in-Gas-Range-Stainless-Steel-Common-30-in-Actual-29-875-in/50354018"
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KSGG700ESS.html"
         }
       ],
       "images": [
@@ -1302,17 +1408,21 @@
       ],
       "retailers": [
         {
-          "name": "Rochester Appliance",
-          "url": "https://www.rochesterappliance.com/products/kitchenaid-ksdb900ess"
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/KitchenAid-7-1-cu-ft-Slide-In-Dual-Fuel-Range-with-AquaLift-Self-Cleaning-True-Convection-Oven-in-Stainless-Steel-KSDB900ESS/205888473",
+          "price": 3499
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/KitchenAid-Deep-Recessed-5-Burners-Self-Cleaning-Convection-Stainless-Steel-Common-30-in-Actual-29-875-in/1000939656"
         },
         {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KSDB900ESS.html"
         },
         {
-          "name": "Home Depot",
-          "url": "https://www.homedepot.com/b/Appliances-Ranges/KitchenAid/2988-in/N-5yc1vZc3o9ZueZ1z1vkoc",
-          "price": 2899
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/kitchenaid-ksdb900ess"
         }
       ],
       "images": [
@@ -1451,7 +1561,7 @@
       "dualFuel": false,
       "finish": "Smudge-Proof Stainless Steel",
       "price": {
-        "street": 1027,
+        "street": 999,
         "msrp": 2149,
         "checkedAt": "2026-12-16"
       },
@@ -1512,6 +1622,15 @@
       ],
       "retailers": [
         {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-5-Element-Slide-In-Front-Control-30-min-Cleaning-Electric-Range-with-Total-Convection-in-Stainless-Steel-GCFE3059BF/334431994",
+          "price": 999
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-30-in-Glass-Top-6-burners-5-3-cu-ft-Air-Fry-Convection-Freestanding-with-WipeClean-Coating-Smudge-Proof-Stainless-Steel/5023011302"
+        },
+        {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfe3059bf",
           "price": 1027
@@ -1556,7 +1675,7 @@
       "dualFuel": false,
       "finish": "Smudge-Proof Stainless Steel",
       "price": {
-        "street": 1397,
+        "street": 1299,
         "msrp": 2249,
         "checkedAt": "2026-12-16"
       },
@@ -1616,6 +1735,19 @@
         "Strong balance of price, capacity, and front-control styling"
       ],
       "retailers": [
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-6-2-cu-ft-5-Element-Slide-In-Electric-Range-w-Total-Convection-Air-Fry-SmudgeProof-Stainless-GCFE3060BF/324587004",
+          "price": 1299
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-30-in-Glass-Top-5-Burners-6-2-cu-ft-Self-Cleaning-Air-Fry-Slide-in-Electric-Range-Fingerprint-Resistant-Stainless-Steel/5014122067"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/frigidaire-gallery-6-2-cu-ft-freestanding-electric-total-convection-range-with-self-cleaning-and-air-fry-stainless-steel/6530959"
+        },
         {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfe3060bf",
@@ -1722,6 +1854,18 @@
         "Large 6.2 cu. ft. capacity with Self-Clean + Steam Clean"
       ],
       "retailers": [
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-5-Element-Slide-In-Electric-Range-in-Smudge-Proof-Stainless-Steel-with-Stone-Baked-Pizza-GCFE3070BF/335976304"
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-30in-Electric-Range-with-Stone-Baked-Pizza/5016151871"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/Frigidaire-Gallery-Stone-Baked-Convection-GCFE3070BF/dp/B0FTGCNNH8"
+        },
         {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfe3070bf",
@@ -1834,6 +1978,22 @@
       ],
       "retailers": [
         {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Professional-30-in-5-Element-Slide-In-Electric-Range-in-Stainless-Steel-with-Air-Fry-and-Total-Convection-PCFE3080AF/329740841"
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Professional-30-in-Glass-Top-5-burners-6-2-cu-ft-Air-Fry-Convection-Oven-Slide-In-Electric-Range-with-WipeClean-Coating-Smudge-Proof-Stainless-Steel/5016383725"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/frigidaire-professional-6-2-cu-ft-freestanding-total-convection-range-with-no-preheat-and-air-fry-stainless-steel/J7CJ3RCVP9"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0DWJTV514"
+        },
+        {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfe3080af",
           "price": 1797
@@ -1939,6 +2099,18 @@
       ],
       "retailers": [
         {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Professional-30-in-5-Elements-Slide-In-Electric-Range-in-Stainless-Steel-with-Stone-Baked-Pizza-PCFE3085BF/344173939"
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-30-Electric-Range-with-Stone-Baked-Pizza/5022551226"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/frigidaire-30-electric-range-with-stone-baked-pizza-stainless-steel/6693007"
+        },
+        {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfe3085bf",
           "price": 1997
@@ -1983,7 +2155,7 @@
       "dualFuel": false,
       "finish": "Stainless Steel",
       "price": {
-        "street": 1899,
+        "street": 1598,
         "msrp": 2599,
         "checkedAt": "2026-12-16"
       },
@@ -2044,8 +2216,12 @@
       ],
       "retailers": [
         {
-          "name": "KitchenAid Official",
-          "url": "https://www.kitchenaid.com/major-appliances/ranges/electric-ranges/p.KSEG700ESS.html"
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/KitchenAid-6-4-cu-ft-5-Burner-Element-Slide-In-Electric-Range-with-Self-Cleaning-Convection-Oven-in-Stainless-Steel-KSEG700ESS/205890127"
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/KitchenAid-Smooth-Surface-5-Elements-6-4-cu-ft-Self-Cleaning-Convection-Slide-in-Electric-Range-Stainless-Steel-Common-30-in-Actual-29-875-in/50372946"
         },
         {
           "name": "AJ Madison",
@@ -2055,6 +2231,10 @@
           "name": "Dunmore Appliance",
           "url": "https://www.dunmoreappliance.com/KitchenAid-KSEG700ESS-SD-30-Inch-5-Element-Electric-Slide-In-Convection-Range",
           "price": 1598
+        },
+        {
+          "name": "KitchenAid Official",
+          "url": "https://www.kitchenaid.com/major-appliances/ranges/electric-ranges/p.KSEG700ESS.html"
         }
       ],
       "images": [
@@ -2149,13 +2329,18 @@
       ],
       "retailers": [
         {
-          "name": "Rochester Appliance",
-          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcri3060bf",
-          "price": 997
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-Gallery-30-in-4-burners-5-3-cu-ft-Air-Fry-Convection-Oven-Freestanding-Single-Induction-Range-Stainless-Steel/5017058391"
         },
         {
           "name": "Best Buy",
-          "url": "https://www.bestbuy.com/product/frigidaire-gallery-30-in-wide-4-elements-5-3-cu-ft-freestanding-electric-induction-total-convection-range-stainless-steel/6638537"
+          "url": "https://www.bestbuy.com/product/frigidaire-gallery-5-3-cu-ft-freestanding-electric-induction-total-convection-range-stainless-steel/6638537",
+          "price": 999.99
+        },
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcri3060bf",
+          "price": 997
         },
         {
           "name": "Abt",
@@ -2257,6 +2442,15 @@
         "Finished sides allow standalone placement at the end of a counter or between cabinets"
       ],
       "retailers": [
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-5-Burner-Freestanding-Gas-Range-in-Stainless-Steel-with-True-Convection-and-Air-Fry-GCRG3060BF/341304668",
+          "price": 1199
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-30-in-5-burners-5-1-cu-ft-Air-Fry-Convection-Oven-Freestanding-Natural-Gas-Range-Fingerprint-Resistant-Stainless-Steel/5018666785"
+        },
         {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcrg3060bf",
@@ -2369,6 +2563,15 @@
       ],
       "retailers": [
         {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/KitchenAid-30-in-4-2-cu-ft-2-5-cu-ft-Convection-Oven-Double-oven-dual-fuel-range-Double-Oven-Dual-Fuel-Range-Stainless-steel/5023014052"
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KFDD500ESS.html",
+          "price": 2999
+        },
+        {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/kitchenaid-kfdd500ess",
           "price": 2697
@@ -2376,11 +2579,6 @@
         {
           "name": "KitchenAid Official",
           "url": "https://www.kitchenaid.com/major-appliances/ranges/dual-fuel-ranges/p.KFDD500ESS.html"
-        },
-        {
-          "name": "AJ Madison",
-          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KFDD500ESS.html",
-          "price": 2999
         }
       ],
       "images": [
@@ -2479,6 +2677,18 @@
         "Uses 30-minute Steam Clean (no high-heat pyrolytic self-clean)"
       ],
       "retailers": [
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-30-in-5-Element-Free-Standing-Rear-Control-Electric-Range-in-Finger-Print-Resistant-Stainless-Steel-with-Air-Fry-GCRE3059BF/343198651"
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-30-in-Glass-Top-4-burners-5-3-cu-ft-Air-Fry-Convection-Oven-Freestanding-Electric-Range-Stainless-Steel/5019193275"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/frigidaire-gallery-30-in-wide-5-element-5-3-cu-ft-freestanding-electric-range-with-total-convection-and-air-fry-stainless-steel/J3GWLTCTRL"
+        },
         {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcre3059bf",
@@ -2580,6 +2790,18 @@
         "Classic rear-control backguard protects your backsplash and keeps knobs out of reach of kids"
       ],
       "retailers": [
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-5-Element-Freestanding-Range-w-Total-Convection-and-Air-Fry-SmudgeProof-Stainless-GCRE3060BF/327652802"
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Frigidaire-Gallery-30-in-Electric-Range/5014581073"
+        },
+        {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/frigidaire-gallery-5-3-cu-ft-freestanding-electric-total-convection-range-with-no-preheat-and-air-fry-stainless-steel/J7CJ3R27QH"
+        },
         {
           "name": "Rochester Appliance",
           "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcre3060bf",
@@ -2685,6 +2907,10 @@
         "Note: Retailers list 5.3 vs 6.2 cu. ft. capacity — confirm interior spec sheet before purchase"
       ],
       "retailers": [
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-30-in-5-Element-Free-Standing-Rear-Control-Electric-Range-in-Stainless-Steel-with-Stone-Baked-Pizza-GCRE3070BF/343317933"
+        },
         {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/GCRE3070BF.html",
@@ -2903,6 +3129,11 @@
       ],
       "retailers": [
         {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/~/CJ3KGT33RK",
+          "price": 9299
+        },
+        {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/DGC7785CTS.html",
           "price": 9299
@@ -2997,13 +3228,18 @@
       ],
       "retailers": [
         {
-          "name": "SKS Official",
-          "url": "https://www.sksappliances.com/en-us/products/cooking/wall-ovens/30-inch-single-wall-oven-steam-combi/",
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/sks-30-built-in-single-electric-convection-wall-oven-with-self-high-heat-self-steam-cleaning-and-steam-combi-stainless-steel/J7G5653474",
           "price": 5199
         },
         {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/SKSSV3001S.html",
+          "price": 5199
+        },
+        {
+          "name": "SKS Official",
+          "url": "https://www.sksappliances.com/en-us/products/cooking/wall-ovens/30-inch-single-wall-oven-steam-combi/",
           "price": 5199
         }
       ],
@@ -3101,6 +3337,11 @@
       ],
       "retailers": [
         {
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/miele-dgc-7470-stainless-steel/CJ3KGT3335",
+          "price": 5499
+        },
+        {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/DGC7470CTS.html",
           "price": 5499
@@ -3195,13 +3436,18 @@
       ],
       "retailers": [
         {
-          "name": "Thermador Official",
-          "url": "https://www.thermador.com/us/en/mkt-product/ovens/steam-ovens/MEDS301BS",
+          "name": "Best Buy",
+          "url": "https://www.bestbuy.com/product/~/J3P322SVLK",
           "price": 6249
         },
         {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/MEDS301BS.html",
+          "price": 6249
+        },
+        {
+          "name": "Thermador Official",
+          "url": "https://www.thermador.com/us/en/mkt-product/ovens/steam-ovens/MEDS301BS",
           "price": 6249
         }
       ],
@@ -3305,6 +3551,15 @@
       ],
       "retailers": [
         {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Cafe-30-in-Single-Electric-Wall-Oven-With-Convection-and-Steam-in-Stainless-Steel-CMB903P2NS1/312444178",
+          "price": 3554
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Cafe-30-in-Pro-Steam-Oven/5001792721"
+        },
+        {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/CMB903P2NS1.html"
         }
@@ -3398,11 +3653,6 @@
       ],
       "retailers": [
         {
-          "name": "Fisher & Paykel Official",
-          "url": "https://www.fisherpaykel.com/us/cooking/ovens/minimal-ovens/30in-series-11-minimal-self-cleaning-steam-assist-oven-ob30smpsug3-84890.html",
-          "price": 7899
-        },
-        {
           "name": "Best Buy",
           "url": "https://www.bestbuy.com/product/fisher-paykel-30-4-9-cu-ft-single-oven-w-steam-assist-6-8-touchscreen-self-cleaning-minimal-grey-gray/J3YZY38L8X",
           "price": 7899
@@ -3410,6 +3660,11 @@
         {
           "name": "AJ Madison",
           "url": "https://www.ajmadison.com/cgi-bin/ajmadison/OB30SMPSUG3.html",
+          "price": 7899
+        },
+        {
+          "name": "Fisher & Paykel Official",
+          "url": "https://www.fisherpaykel.com/us/cooking/ovens/minimal-ovens/30in-series-11-minimal-self-cleaning-steam-assist-oven-ob30smpsug3-84890.html",
           "price": 7899
         }
       ],
@@ -3502,14 +3757,23 @@
       ],
       "retailers": [
         {
-          "name": "AJ Madison",
-          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/NV51CG600SSR.html",
-          "price": 2094
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Samsung-30-in-Single-Electric-Wall-Oven-in-Stainless-Steel-with-Steam-Cooking-NV51CG600SSR/325664508",
+          "price": 2099
+        },
+        {
+          "name": "Lowe's",
+          "url": "https://www.lowes.com/pd/Samsung-30-in-Self-cleaning-Air-Fry-Air-Sous-Vide-Convection-Smart-Single-Electric-Wall-Oven-Stainless-Steel/5014705131"
         },
         {
           "name": "Best Buy",
           "url": "https://www.bestbuy.com/product/x/J3ZYG299G8",
-          "price": 2100
+          "price": 2099.99
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/NV51CG600SSR.html",
+          "price": 2094
         },
         {
           "name": "Samsung Official",

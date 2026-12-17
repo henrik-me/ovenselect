@@ -991,6 +991,11 @@ img {
   text-decoration: none;
 }
 
+.retailer-price {
+  color: #15803d;
+  font-weight: 700;
+}
+
 .card-footer-actions {
   display: grid;
   grid-template-columns: auto 1fr;

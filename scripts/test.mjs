@@ -11,22 +11,30 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, 'data', 'ovens.json');
 const DIST_HTML = path.join(ROOT, 'dist', 'index.html');
 
-test('catalog passes strict schema validation across all cooktop types', () => {
+test('catalog passes strict schema validation across all cooktop and installation types', () => {
   const data = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
   const result = validateCatalog(data);
   assert.deepEqual(result.errors, [], `Validation errors: ${result.errors.join('; ')}`);
   assert.ok(result.counts.gas > 0, 'Expected at least 1 gas/dual-fuel model');
   assert.ok(result.counts.electric > 0, 'Expected at least 1 electric model');
   assert.ok(result.counts.induction > 0, 'Expected at least 1 induction model');
+  assert.ok(result.installCounts['slide-in'] > 0, 'Expected slide-in ranges');
+  assert.ok(result.installCounts.freestanding > 0, 'Expected freestanding ranges');
+  assert.ok(result.installCounts['built-in'] > 0, 'Expected built-in steam ovens');
   for (const oven of data.ovens) {
     assert.ok(
-      oven.dimensions.widthIn >= 29.0 && oven.dimensions.widthIn <= 30.75,
+      oven.dimensions.widthIn >= 28.0 && oven.dimensions.widthIn <= 30.75,
       `${oven.model} width ${oven.dimensions.widthIn}" out of ~30" range`
+    );
+    assert.equal(
+      /downdraft/i.test(oven.name + ' ' + (oven.cooktop?.summary || '')),
+      false,
+      `${oven.model} should not be a downdraft model`
     );
   }
 });
 
-test('standalone HTML build compiles cleanly with pre-rendered fallback and valid inline script', () => {
+test('standalone HTML build compiles cleanly with default built-in exclusion and valid inline script', () => {
   build();
   assert.ok(fs.existsSync(DIST_HTML), 'dist/index.html should exist');
   const html = fs.readFileSync(DIST_HTML, 'utf8');
@@ -44,22 +52,30 @@ test('standalone HTML build compiles cleanly with pre-rendered fallback and vali
   assert.ok(html.includes('@media (max-width: 1024px)'), 'Expected iPad portrait breakpoint');
   assert.ok(html.includes('@media (max-width: 640px)'), 'Expected iPhone breakpoint');
 
-  // Every oven is pre-rendered for JS-disabled email/Quick Look viewers
+  // Pre-rendered HTML includes ranges and filters out built-in ovens by default
+  const cardsSection = html.match(/<div class="cards-grid" id="cards-grid">([\s\S]*?)<\/div>\s*<\/section>/);
+  assert.ok(cardsSection, 'cards-grid container should exist');
   for (const oven of data.ovens) {
-    assert.ok(
-      html.includes(`data-oven-id="${oven.id}"`),
-      `Missing pre-rendered card for ${oven.id}`
-    );
+    const presentInPrerender = cardsSection[1].includes(`data-oven-id="${oven.id}"`);
+    if (oven.installationType === 'built-in') {
+      assert.equal(presentInPrerender, false, `Built-in ${oven.id} should be filtered out by default`);
+    } else {
+      assert.equal(presentInPrerender, true, `Range ${oven.id} should be pre-rendered`);
+    }
   }
 
-  // Embedded catalog JSON parses identically
+  // Embedded catalog JSON parses identically and includes all ranges + built-in models
   const jsonMatch = html.match(/<script id="catalog-data" type="application\/json">([\s\S]*?)<\/script>/);
   assert.ok(jsonMatch, 'Embedded catalog-data script tag should exist');
   const parsed = JSON.parse(jsonMatch[1]);
   assert.equal(parsed.ovens.length, data.ovens.length);
 
-  // Inline app JS parses without syntax errors
+  // Inline app JS parses without syntax errors and keeps built-in off by default
   const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
   assert.equal(scripts.length, 1, 'Expected one inline application script block');
   assert.doesNotThrow(() => new Function(scripts[0][1]), 'Inline JS must parse cleanly');
+  assert.ok(
+    scripts[0][1].includes("DEFAULT_INSTALL_TYPES = ['slide-in', 'freestanding', 'pro-style']"),
+    'Default install types should exclude built-in'
+  );
 });

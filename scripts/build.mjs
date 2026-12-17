@@ -35,17 +35,28 @@ function cooktopLabel(type) {
   if (type === 'induction') return 'Induction';
   if (type === 'gas') return 'Gas';
   if (type === 'electric') return 'Electric';
+  if (type === 'built-in') return 'Built-In (Any Cooktop)';
+  return type;
+}
+
+function installLabel(type) {
+  if (type === 'slide-in') return 'Slide-In';
+  if (type === 'freestanding') return 'Freestanding';
+  if (type === 'pro-style') return 'Pro-Style';
+  if (type === 'built-in') return 'Built-In';
   return type;
 }
 
 /**
- * Pre-renders static cards directly into the HTML so even JS-disabled viewers
- * (e.g., Apple Mail / iPadOS Quick Look email previews) display all ovens, photos,
- * specs, dimensions, and buy/video links.
+ * Pre-renders default floor-standing range cards directly into the HTML
+ * (Built-In ovens are filtered out by default) so even JS-disabled viewers
+ * display all default ranges, photos, specs, dimensions, and buy/video links.
  */
 function prerenderCards(catalog) {
   const features = catalog.featureDefinitions || [];
-  const sorted = [...catalog.ovens].sort((a, b) => a.price.street - b.price.street);
+  const sorted = catalog.ovens
+    .filter((o) => o.installationType !== 'built-in')
+    .sort((a, b) => a.price.street - b.price.street);
 
   return sorted
     .map((oven) => {
@@ -62,6 +73,7 @@ function prerenderCards(catalog) {
         <div class="card-media">
           <div class="card-badges-top">
             <span class="cooktop-badge cooktop-badge-${esc(oven.cooktopType)}">${esc(cooktopLabel(oven.cooktopType))}</span>
+            <span class="install-badge">${esc(installLabel(oven.installationType))}</span>
             ${oven.dualFuel ? '<span class="dual-fuel-badge">Dual Fuel</span>' : ''}
           </div>
           <div class="card-main-photo-wrap">
@@ -71,7 +83,7 @@ function prerenderCards(catalog) {
             cooktopImg
               ? `<div class="card-thumbs">
                   <span class="thumb-btn active"><img src="${esc(frontImg.url)}" alt="Front" loading="lazy" referrerpolicy="no-referrer"><span>front</span></span>
-                  <span class="thumb-btn"><img src="${esc(cooktopImg.url)}" alt="Cooktop" loading="lazy" referrerpolicy="no-referrer"><span>cooktop</span></span>
+                  <span class="thumb-btn"><img src="${esc(cooktopImg.url)}" alt="Cooktop" loading="lazy" referrerpolicy="no-referrer"><span>${esc(cooktopImg.category)}</span></span>
                   ${oven.videos && oven.videos.length ? `<a class="video-pill-btn" href="${esc(oven.videos[0].url)}" target="_blank" rel="noopener noreferrer">▶ Video</a>` : ''}
                 </div>`
               : ''
@@ -128,7 +140,7 @@ function prerenderCards(catalog) {
 
 export function build() {
   const catalog = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
-  const { errors, counts, total } = validateCatalog(catalog);
+  const { errors, counts, installCounts, total } = validateCatalog(catalog);
   if (errors.length > 0) {
     console.error('Build aborted due to catalog validation errors:');
     for (const e of errors) console.error('  -', e);
@@ -139,15 +151,21 @@ export function build() {
   const styles = fs.readFileSync(STYLES_PATH, 'utf8');
   const script = fs.readFileSync(SCRIPT_PATH, 'utf8');
 
-  // Escape </script> sequences safely when embedding JSON inside a script tag
+  const rangeCount = total - (installCounts['built-in'] || 0);
+  const dualFuelCount = catalog.ovens.filter((o) => o.cooktopType === 'gas' && o.dualFuel).length;
+  const gasOnlyCount = counts.gas - dualFuelCount;
+  // Escape < sequences safely when embedding JSON inside a script tag
   const safeJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 
   const html = template
     .replaceAll('{{TITLE}}', () => esc(catalog.metadata.title))
     .replaceAll('{{TOTAL_COUNT}}', () => String(total))
+    .replaceAll('{{RANGE_COUNT}}', () => String(rangeCount))
     .replaceAll('{{COUNT_INDUCTION}}', () => String(counts.induction))
-    .replaceAll('{{COUNT_GAS}}', () => String(counts.gas))
+    .replaceAll('{{COUNT_GAS_ONLY}}', () => String(gasOnlyCount))
+    .replaceAll('{{COUNT_DUAL_FUEL}}', () => String(dualFuelCount))
     .replaceAll('{{COUNT_ELECTRIC}}', () => String(counts.electric))
+    .replaceAll('{{COUNT_BUILTIN}}', () => String(installCounts['built-in'] || 0))
     .replaceAll('{{LAST_UPDATED}}', () => esc(catalog.metadata.lastUpdated))
     .replace('{{STYLES}}', () => styles)
     .replace('{{PRERENDERED_CARDS}}', () => prerenderCards(catalog))

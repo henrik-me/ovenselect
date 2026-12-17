@@ -16,35 +16,40 @@
         <div class="brand-title-row">
           <span class="brand-mark" aria-hidden="true">♨</span>
           <h1>OvenSelect</h1>
-          <span class="scope-pill">~30" Slide-In • Steam Bake</span>
+          <span class="scope-pill">~30" Ranges &amp; Built-In • Steam Bake</span>
         </div>
-        <p class="brand-subtitle">Compare 30" slide-in ranges with verified steam baking across gas, electric, and induction cooktops.</p>
+        <p class="brand-subtitle">Compare 30" slide-in, freestanding, pro-style, and optional built-in steam ovens across gas, electric, and induction cooktops.</p>
       </div>
       <div class="header-meta">
-        <span class="meta-chip" id="catalog-count-chip">{{TOTAL_COUNT}} verified models</span>
+        <span class="meta-chip" id="catalog-count-chip">{{RANGE_COUNT}} ranges + {{COUNT_BUILTIN}} built-in</span>
         <span class="meta-chip">Updated {{LAST_UPDATED}}</span>
         <button type="button" class="btn btn-ghost btn-sm js-only" id="btn-export-notes" title="Export saved favorites &amp; notes">Export Notes</button>
       </div>
     </div>
 
-    <div class="cooktop-bar js-only" role="region" aria-label="Cooktop type selector">
+    <div class="cooktop-bar js-only" role="region" aria-label="Cooktop and installation selector">
       <div class="cooktop-bar-inner">
-        <div class="cooktop-segmented" role="group" aria-label="Filter by cooktop type" id="cooktop-tabs">
-          <button type="button" class="cooktop-tab active" data-cooktop="all">
-            <span>All Cooktops</span>
-            <span class="tab-count" data-count-for="all">{{TOTAL_COUNT}}</span>
+        <div class="cooktop-segmented" role="group" aria-label="Filter by fuel and cooktop type" id="cooktop-tabs">
+          <button type="button" class="cooktop-tab cooktop-tab-all active" data-cooktop="all">
+            <span>All Ranges</span>
+            <span class="tab-count" data-count-for="all">{{RANGE_COUNT}}</span>
           </button>
-          <button type="button" class="cooktop-tab" data-cooktop="induction">
+          <button type="button" class="cooktop-tab" data-cooktop="induction" title="Induction cooktop + Electric oven">
             <span class="dot dot-induction"></span>
             <span>Induction</span>
             <span class="tab-count" data-count-for="induction">{{COUNT_INDUCTION}}</span>
           </button>
-          <button type="button" class="cooktop-tab" data-cooktop="gas">
+          <button type="button" class="cooktop-tab" data-cooktop="gas" title="Gas cooktop + Gas oven">
             <span class="dot dot-gas"></span>
-            <span>Gas &amp; Dual Fuel</span>
-            <span class="tab-count" data-count-for="gas">{{COUNT_GAS}}</span>
+            <span>Gas</span>
+            <span class="tab-count" data-count-for="gas">{{COUNT_GAS_ONLY}}</span>
           </button>
-          <button type="button" class="cooktop-tab" data-cooktop="electric">
+          <button type="button" class="cooktop-tab" data-cooktop="dual-fuel" title="Gas cooktop + Electric oven">
+            <span class="dot dot-dual-fuel"></span>
+            <span>Dual Fuel</span>
+            <span class="tab-count" data-count-for="dual-fuel">{{COUNT_DUAL_FUEL}}</span>
+          </button>
+          <button type="button" class="cooktop-tab" data-cooktop="electric" title="Radiant electric cooktop + Electric oven">
             <span class="dot dot-electric"></span>
             <span>Electric</span>
             <span class="tab-count" data-count-for="electric">{{COUNT_ELECTRIC}}</span>
@@ -52,6 +57,10 @@
         </div>
 
         <div class="toolbar-quick-actions">
+          <button type="button" class="btn btn-secondary btn-builtin-toggle" id="btn-toggle-builtin" aria-pressed="false" title="Built-in 30&quot; wall &amp; under-counter steam ovens are hidden by default — click to include">
+            <span class="dot dot-builtin"></span>
+            <span>Include Built-In (<span id="builtin-count">{{COUNT_BUILTIN}}</span>)</span>
+          </button>
           <button type="button" class="btn btn-secondary btn-filter-drawer" id="btn-open-filters" aria-expanded="false" aria-controls="filter-sidebar">
             <span>Filters</span>
             <span class="badge-pill" id="mobile-filter-badge" hidden>0</span>
@@ -113,6 +122,14 @@
             <button type="button" class="chip-btn" data-max-price="3200">Under $3,200</button>
             <button type="button" class="chip-btn" data-max-price="4500">Under $4,500</button>
           </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label-row">
+            <span class="filter-label">Installation Type</span>
+            <span class="filter-hint">Built-In off by default</span>
+          </div>
+          <div class="checkbox-list" id="filter-install-types"></div>
         </div>
 
         <div class="filter-group">

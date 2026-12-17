@@ -8,20 +8,39 @@
   const FEATURES = CATALOG.featureDefinitions || [];
 
   const STEAM_LABELS = {
-    'true-steam-reservoir': 'True Steam (Built-in Reservoir)',
-    'steam-combi': 'Steam Combi Convection',
+    'combi-steam-plumbed': 'Full Combi-Steam (Plumbed Water Line)',
+    'combi-steam-tank': 'Full Combi-Steam (Removable Tank)',
+    'steam-assist-tank': 'Steam Assist (Built-In Water Tank)',
     'moisture-plus': 'Moisture Plus (Steam Injection)',
     'steam-bake-tray': 'Steam Bake (Removable Water Rack / Tray)',
     'steam-bake-oven-floor': 'Steam Bake (Recessed Oven Floor)'
   };
 
   const STEAM_RANK = {
-    'steam-combi': 1,
-    'true-steam-reservoir': 2,
-    'moisture-plus': 3,
-    'steam-bake-tray': 4,
-    'steam-bake-oven-floor': 5
+    'combi-steam-plumbed': 1,
+    'combi-steam-tank': 2,
+    'steam-assist-tank': 3,
+    'moisture-plus': 4,
+    'steam-bake-tray': 5,
+    'steam-bake-oven-floor': 6
   };
+
+  const INSTALL_LABELS = {
+    'slide-in': 'Slide-In (Front-Control)',
+    freestanding: 'Freestanding (Rear-Control)',
+    'pro-style': 'Pro-Style (30" Range)',
+    'built-in': 'Built-In Wall / Under-Counter'
+  };
+
+  const INSTALL_SHORT = {
+    'slide-in': 'Slide-In',
+    freestanding: 'Freestanding',
+    'pro-style': 'Pro-Style',
+    'built-in': 'Built-In'
+  };
+
+  const INSTALL_ORDER = ['slide-in', 'freestanding', 'pro-style', 'built-in'];
+  const DEFAULT_INSTALL_TYPES = ['slide-in', 'freestanding', 'pro-style'];
 
   const STORAGE_KEY = 'ovenselect_user_state_v1';
 
@@ -62,6 +81,7 @@
     priceMax: '',
     maxWidth: '',
     minCapacity: '',
+    installTypes: new Set(DEFAULT_INSTALL_TYPES),
     steamTypes: new Set(),
     brands: new Set(),
     features: new Set(),
@@ -111,7 +131,12 @@
     if (type === 'induction') return 'Induction';
     if (type === 'gas') return 'Gas';
     if (type === 'electric') return 'Electric';
+    if (type === 'built-in') return 'Built-In • Any Cooktop';
     return type;
+  }
+
+  function installLabel(type) {
+    return INSTALL_SHORT[type] || type;
   }
 
   function getFilteredOvens() {
@@ -122,7 +147,14 @@
     const minCap = state.minCapacity !== '' ? Number(state.minCapacity) : null;
 
     const list = OVENS.filter((o) => {
-      if (state.cooktop !== 'all' && o.cooktopType !== state.cooktop) return false;
+      if (!state.installTypes.has(o.installationType)) return false;
+      // Built-in ovens have no cooktop and can be paired with any 30" cooktop when explicitly enabled
+      if (state.cooktop !== 'all' && o.cooktopType !== 'built-in') {
+        if (state.cooktop === 'gas' && !(o.cooktopType === 'gas' && !o.dualFuel)) return false;
+        if (state.cooktop === 'dual-fuel' && !(o.cooktopType === 'gas' && o.dualFuel)) return false;
+        if (state.cooktop === 'induction' && o.cooktopType !== 'induction') return false;
+        if (state.cooktop === 'electric' && o.cooktopType !== 'electric') return false;
+      }
       if (state.favoritesOnly && !state.favorites.has(o.id)) return false;
       if (state.hasVideoOnly && (!o.videos || o.videos.length === 0)) return false;
       if (minP !== null && o.price.street < minP) return false;
@@ -144,6 +176,8 @@
           o.brand,
           o.model,
           o.name,
+          o.installationType,
+          INSTALL_LABELS[o.installationType] || '',
           o.cooktopType,
           o.steam.typeLabel,
           o.steam.summary,
@@ -188,6 +222,22 @@
   }
 
   function buildSidebarFilters() {
+    // Installation types
+    const installCounts = {};
+    for (const o of OVENS) {
+      installCounts[o.installationType] = (installCounts[o.installationType] || 0) + 1;
+    }
+    $('filter-install-types').innerHTML = INSTALL_ORDER.filter((k) => installCounts[k] > 0)
+      .map(
+        (key) => `
+      <label class="checkbox-item">
+        <input type="checkbox" data-filter-install="${esc(key)}" ${state.installTypes.has(key) ? 'checked' : ''}>
+        <span>${esc(INSTALL_LABELS[key] || key)}</span>
+        <span class="item-count">${installCounts[key]}</span>
+      </label>`
+      )
+      .join('');
+
     // Steam types
     const steamCounts = {};
     for (const o of OVENS) {
@@ -302,6 +352,7 @@
       <div class="card-media">
         <div class="card-badges-top">
           <span class="cooktop-badge cooktop-badge-${esc(oven.cooktopType)}">${esc(cooktopLabel(oven.cooktopType))}</span>
+          <span class="install-badge">${esc(installLabel(oven.installationType))}</span>
           ${oven.dualFuel ? '<span class="dual-fuel-badge">Dual Fuel</span>' : ''}
         </div>
         <button type="button" class="card-fav-btn ${isSaved ? 'saved' : ''}" data-toggle-fav="${esc(oven.id)}" aria-label="${isSaved ? 'Remove from saved' : 'Save range'}" title="${isSaved ? 'Saved' : 'Save range'}">
@@ -343,13 +394,13 @@
             <span class="spec-cell-val">${fmtIn(oven.dimensions.widthIn)}</span>
           </div>
           <div class="spec-cell">
-            <span class="spec-cell-label">Max Power</span>
-            <span class="spec-cell-val">${esc(oven.cooktop.maxPowerLabel)}</span>
+            <span class="spec-cell-label">${oven.installationType === 'built-in' ? 'Mount' : 'Max Power'}</span>
+            <span class="spec-cell-val">${esc(oven.installationType === 'built-in' ? (oven.specs.underCounterApproved ? 'Wall / Under-Ctr' : 'Wall Oven') : oven.cooktop.maxPowerLabel)}</span>
           </div>
         </div>
 
         <div class="dims-line">
-          <strong>Size:</strong> ${fmtIn(oven.dimensions.widthIn)} W × ${fmtIn(oven.dimensions.heightIn)} H × ${fmtIn(oven.dimensions.depthWithHandleIn)} D • ${oven.cooktop.burnerCount} burners
+          <strong>Size:</strong> ${fmtIn(oven.dimensions.widthIn)} W × ${fmtIn(oven.dimensions.heightIn)} H × ${fmtIn(oven.dimensions.depthWithHandleIn)} D • ${oven.installationType === 'built-in' ? esc(oven.specs.electrical || '240V Built-In') : oven.cooktop.burnerCount + ' burners'}
         </div>
 
         <div class="feature-pills">
@@ -421,7 +472,7 @@
           </td>
           <td>
             <span class="cooktop-badge cooktop-badge-${esc(o.cooktopType)}">${esc(cooktopLabel(o.cooktopType))}</span>
-            ${o.dualFuel ? '<div style="font-size:0.7rem;margin-top:3px;font-weight:700">Dual Fuel</div>' : ''}
+            <div style="font-size:0.7rem;margin-top:3px;color:var(--text-muted);font-weight:700">${esc(installLabel(o.installationType))}${o.dualFuel ? ' • Dual Fuel' : ''}</div>
           </td>
           <td>${esc(o.steam.typeLabel || STEAM_LABELS[o.steam.type])}</td>
           <td><strong>${fmtPrice(o.price.street)}</strong></td>
@@ -446,6 +497,14 @@
     if (state.priceMax !== '') chips.push({ label: `Max $${state.priceMax}`, clear: () => { state.priceMax = ''; $('price-max').value = ''; } });
     if (state.maxWidth !== '') chips.push({ label: `Width ≤ ${state.maxWidth}"`, clear: () => { state.maxWidth = ''; $('max-width').value = ''; } });
     if (state.minCapacity !== '') chips.push({ label: `Cap ≥ ${state.minCapacity} cu ft`, clear: () => { state.minCapacity = ''; $('min-capacity').value = ''; } });
+    if (state.installTypes.has('built-in')) {
+      chips.push({ label: 'Built-In Included', clear: () => { state.installTypes.delete('built-in'); syncSidebarInputs(); } });
+    }
+    for (const t of DEFAULT_INSTALL_TYPES) {
+      if (!state.installTypes.has(t)) {
+        chips.push({ label: `Hiding ${installLabel(t)}`, clear: () => { state.installTypes.add(t); syncSidebarInputs(); } });
+      }
+    }
     for (const s of state.steamTypes) {
       chips.push({ label: STEAM_LABELS[s] || s, clear: () => { state.steamTypes.delete(s); syncSidebarInputs(); } });
     }
@@ -543,6 +602,11 @@
             label: 'MSRP',
             vals: selected.map((o) => (o.price.msrp ? fmtPrice(o.price.msrp) : '—')),
             raw: selected.map((o) => o.price.msrp || '')
+          },
+          {
+            label: 'Installation Type',
+            vals: selected.map((o) => `<strong>${esc(INSTALL_LABELS[o.installationType] || o.installationType)}</strong>`),
+            raw: selected.map((o) => o.installationType)
           },
           {
             label: 'Cooktop Type',
@@ -711,7 +775,7 @@
     if (state.detailPhotoIndex >= imgs.length) state.detailPhotoIndex = 0;
     const activeImg = imgs[state.detailPhotoIndex] || imgs[0] || { url: '', caption: '' };
 
-    $('detail-eyebrow').textContent = `${oven.brand} • Model ${oven.model} • ${cooktopLabel(oven.cooktopType)}${oven.dualFuel ? ' (Dual Fuel)' : ''}`;
+    $('detail-eyebrow').textContent = `${oven.brand} • Model ${oven.model} • ${installLabel(oven.installationType)} • ${cooktopLabel(oven.cooktopType)}${oven.dualFuel ? ' (Dual Fuel)' : ''}`;
     $('detail-modal-title').textContent = oven.name;
 
     const canEmbedYoutube = window.location.protocol === 'http:' || window.location.protocol === 'https:';
@@ -798,14 +862,16 @@
             <div class="dim-card"><span>Height</span><strong>${fmtIn(oven.dimensions.heightIn)}</strong></div>
             <div class="dim-card"><span>Depth (w/ Handle)</span><strong>${fmtIn(oven.dimensions.depthWithHandleIn)}</strong></div>
             <div class="dim-card"><span>Depth (No Handle)</span><strong>${fmtIn(oven.dimensions.depthWithoutHandleIn)}</strong></div>
-            <div class="dim-card"><span>Cutout (W × D)</span><strong>${fmtIn(oven.dimensions.cutoutWidthIn)} × ${fmtIn(oven.dimensions.cutoutDepthIn)}</strong></div>
+            <div class="dim-card"><span>Cutout (W × D${oven.dimensions.cutoutHeightIn ? ' × H' : ''})</span><strong>${fmtIn(oven.dimensions.cutoutWidthIn)} × ${fmtIn(oven.dimensions.cutoutDepthIn)}${oven.dimensions.cutoutHeightIn ? ' × ' + fmtIn(oven.dimensions.cutoutHeightIn) : ''}</strong></div>
             <div class="dim-card"><span>Oven Capacity</span><strong>${oven.dimensions.ovenCapacityCuFt} cu. ft.</strong></div>
           </div>
 
           <div class="detail-section">
-            <h3>Cooktop &amp; Core Specs</h3>
+            <h3>${oven.installationType === 'built-in' ? 'Installation & Core Specs' : 'Cooktop & Core Specs'}</h3>
             <ul style="margin:0;padding-left:18px;font-size:0.86rem;display:grid;gap:4px">
-              <li><strong>Cooktop:</strong> ${oven.cooktop.burnerCount} burners • Max ${esc(oven.cooktop.maxPowerLabel)} — ${esc(oven.cooktop.summary)}</li>
+              <li><strong>Install Type:</strong> ${esc(INSTALL_LABELS[oven.installationType] || oven.installationType)}${oven.specs.underCounterApproved ? ' (Under-counter approved)' : ''}</li>
+              <li><strong>${oven.installationType === 'built-in' ? 'Cooktop Pairing:' : 'Cooktop:'}</strong> ${oven.installationType === 'built-in' ? esc(oven.cooktop.summary) : `${oven.cooktop.burnerCount} burners • Max ${esc(oven.cooktop.maxPowerLabel)} — ${esc(oven.cooktop.summary)}`}</li>
+              ${oven.specs.electrical ? `<li><strong>Electrical:</strong> ${esc(oven.specs.electrical)}</li>` : ''}
               <li><strong>Convection:</strong> ${esc(oven.specs.convectionType)}</li>
               <li><strong>Controls:</strong> ${esc(oven.specs.controlType)}</li>
               <li><strong>Drawer:</strong> ${esc(oven.specs.drawerType)} • <strong>Finish:</strong> ${esc(oven.finish)}</li>
@@ -890,6 +956,9 @@
   }
 
   function syncSidebarInputs() {
+    document.querySelectorAll('[data-filter-install]').forEach((el) => {
+      el.checked = state.installTypes.has(el.dataset.filterInstall);
+    });
     document.querySelectorAll('[data-filter-steam]').forEach((el) => {
       el.checked = state.steamTypes.has(el.dataset.filterSteam);
     });
@@ -909,6 +978,7 @@
     state.priceMax = '';
     state.maxWidth = '';
     state.minCapacity = '';
+    state.installTypes = new Set(DEFAULT_INSTALL_TYPES);
     state.steamTypes.clear();
     state.brands.clear();
     state.features.clear();
@@ -926,11 +996,20 @@
 
   function renderAll() {
     const filtered = getFilteredOvens();
+    const builtInEnabled = state.installTypes.has('built-in');
+    const totalBuiltIn = OVENS.filter((o) => o.installationType === 'built-in').length;
+    const totalRanges = OVENS.length - totalBuiltIn;
 
     // Update cooktop tabs
     document.querySelectorAll('.cooktop-tab').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.cooktop === state.cooktop);
     });
+
+    // Update Built-In toggle button
+    const biBtn = $('btn-toggle-builtin');
+    if (biBtn) {
+      biBtn.setAttribute('aria-pressed', String(builtInEnabled));
+    }
 
     // Update saved button
     $('saved-count').textContent = String(state.favorites.size);
@@ -948,7 +1027,9 @@
       btn.classList.toggle('active', state.priceMax === btn.dataset.maxPrice);
     });
 
-    $('results-count').textContent = `Showing ${filtered.length} of ${OVENS.length} ranges`;
+    $('results-count').textContent = builtInEnabled
+      ? `Showing ${filtered.length} of ${OVENS.length} ovens (ranges + built-in)`
+      : `Showing ${filtered.length} of ${totalRanges} ranges (${totalBuiltIn} built-in hidden by default)`;
     renderActiveFilterChips();
 
     const empty = filtered.length === 0;
@@ -1023,6 +1104,17 @@
       renderAll();
     });
 
+    // Built-In toggle button
+    const biBtn = $('btn-toggle-builtin');
+    if (biBtn) {
+      biBtn.addEventListener('click', () => {
+        if (state.installTypes.has('built-in')) state.installTypes.delete('built-in');
+        else state.installTypes.add('built-in');
+        syncSidebarInputs();
+        renderAll();
+      });
+    }
+
     // Saved filter
     $('btn-favorites-only').addEventListener('click', () => {
       state.favoritesOnly = !state.favoritesOnly;
@@ -1085,7 +1177,11 @@
     // Sidebar checkboxes
     $('filter-sidebar').addEventListener('change', (e) => {
       const t = e.target;
-      if (t.dataset.filterSteam) {
+      if (t.dataset.filterInstall) {
+        if (t.checked) state.installTypes.add(t.dataset.filterInstall);
+        else state.installTypes.delete(t.dataset.filterInstall);
+        renderAll();
+      } else if (t.dataset.filterSteam) {
         if (t.checked) state.steamTypes.add(t.dataset.filterSteam);
         else state.steamTypes.delete(t.dataset.filterSteam);
         renderAll();

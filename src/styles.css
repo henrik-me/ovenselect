@@ -217,7 +217,33 @@ img {
 }
 .dot-induction { background: var(--induction); }
 .dot-gas { background: var(--gas); }
+.dot-dual-fuel { background: #18181b; }
 .dot-electric { background: var(--electric); }
+.dot-builtin { background: #0f766e; }
+
+.btn-builtin-toggle[aria-pressed="true"] {
+  background: #f0fdfa;
+  border-color: #0f766e;
+  color: #0f766e;
+}
+
+.cooktop-badge-built-in {
+  background: #f0fdfa;
+  color: #0f766e;
+  border: 1px solid #99f6e4;
+}
+
+.install-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #3f3f46;
+  border: 1px solid var(--border-strong);
+}
 
 .toolbar-quick-actions {
   display: flex;
@@ -1640,6 +1666,10 @@ img {
     grid-template-columns: 1fr 1fr;
     width: 100%;
     overflow: visible;
+  }
+
+  .cooktop-tab-all {
+    grid-column: 1 / -1;
   }
 
   .cooktop-tab {

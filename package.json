@@ -1,0 +1,16 @@
+{
+  "name": "ovenselect",
+  "version": "1.0.0",
+  "description": "Standalone 30-inch slide-in steam-bake range comparison tool across gas, electric, and induction cooktops",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "check-links": "node scripts/validate.mjs --check-links",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

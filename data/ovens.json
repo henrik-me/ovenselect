@@ -1,0 +1,2015 @@
+{
+  "metadata": {
+    "title": "OvenSelect — 30\" Slide-In Steam-Bake Range Finder",
+    "lastUpdated": "2026-12-16",
+    "currency": "USD",
+    "notes": "All models are ~30\" wide front-control / slide-in ranges verified to offer steam baking (excluding steam-clean-only ovens). Street prices are observed US retail prices and fluctuate with promotions."
+  },
+  "featureDefinitions": [
+    {
+      "key": "trueConvection",
+      "label": "True / European Convection",
+      "category": "Cooking",
+      "description": "Dedicated third heating element behind the convection fan for even multi-rack baking."
+    },
+    {
+      "key": "steamRoast",
+      "label": "Steam Roast",
+      "category": "Steam",
+      "description": "Dedicated steam-assisted roasting mode for tender meats and crisp skin."
+    },
+    {
+      "key": "airFry",
+      "label": "Air Fry",
+      "category": "Cooking",
+      "description": "High-heat convection air fry mode built into the oven."
+    },
+    {
+      "key": "airSousVide",
+      "label": "Air Sous Vide",
+      "category": "Cooking",
+      "description": "Low-temperature controlled airflow mode for vacuum-sealed sous vide cooking."
+    },
+    {
+      "key": "stoneBakedPizza",
+      "label": "Stone-Baked Pizza (750°F)",
+      "category": "Cooking",
+      "description": "High-temperature pizza mode with included baking stone, shield, and peel."
+    },
+    {
+      "key": "breadProof",
+      "label": "Bread Proofing",
+      "category": "Cooking",
+      "description": "Dedicated low-temperature mode for rising yeast dough."
+    },
+    {
+      "key": "dehydrate",
+      "label": "Dehydrate",
+      "category": "Cooking",
+      "description": "Low-temperature airflow mode for dehydrating fruit, herbs, or jerky."
+    },
+    {
+      "key": "noPreheat",
+      "label": "No Preheat",
+      "category": "Cooking",
+      "description": "Skip oven preheating for select everyday single-rack dishes."
+    },
+    {
+      "key": "tempProbe",
+      "label": "Temperature Probe",
+      "category": "Controls",
+      "description": "Integrated wired or wireless meat probe connected to oven controls."
+    },
+    {
+      "key": "bridgeOrFlexZone",
+      "label": "Bridge / Griddle / Triple Zone",
+      "category": "Cooktop",
+      "description": "Combined bridge element, center oval griddle burner, or multi-ring flex element."
+    },
+    {
+      "key": "selfClean",
+      "label": "Self-Clean (Pyrolytic)",
+      "category": "Cleaning",
+      "description": "High-temperature pyrolytic self-cleaning cycle."
+    },
+    {
+      "key": "steamClean",
+      "label": "Steam Clean",
+      "category": "Cleaning",
+      "description": "Quick low-temperature steam-assisted wipe-down cycle."
+    },
+    {
+      "key": "warmingOrBakingDrawer",
+      "label": "Warming / Baking Drawer",
+      "category": "Storage",
+      "description": "Heated bottom drawer for keeping dishes warm or secondary baking."
+    },
+    {
+      "key": "wifiSmart",
+      "label": "Wi-Fi / Smart App",
+      "category": "Controls",
+      "description": "Remote monitoring, notifications, or control via smartphone app."
+    },
+    {
+      "key": "physicalKnobs",
+      "label": "Physical Burner Knobs",
+      "category": "Controls",
+      "description": "Tactile front control knobs rather than glass touch-only cooktop controls."
+    },
+    {
+      "key": "telescopicRack",
+      "label": "Glide / Telescopic Rack",
+      "category": "Convenience",
+      "description": "Smooth ball-bearing sliding rack included."
+    },
+    {
+      "key": "sabbathMode",
+      "label": "Sabbath Mode (Star-K)",
+      "category": "Controls",
+      "description": "Star-K certified Sabbath mode support."
+    },
+    {
+      "key": "dualFuel",
+      "label": "Dual Fuel",
+      "category": "Fuel",
+      "description": "Gas cooktop paired with a precision electric convection oven."
+    }
+  ],
+  "ovens": [
+    {
+      "id": "frigidaire-gcfi3060bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCFI3060BF",
+      "name": "30\" Front-Control Slide-In Induction Range with Total Convection",
+      "cooktopType": "induction",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1397,
+        "msrp": 2599,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Pour up to 2.5 cups of water directly into the cool recessed oven floor cavity for Steam Bake and Steam Roast modes, ideal for crusty artisan breads and juicy roasts."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.2
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3600,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,600 W",
+        "powerScore": 90,
+        "summary": "5 induction zones with 3,600 W Power Boost, Bridge element, and Auto-Sizing Pan Detection"
+      },
+      "specs": {
+        "convectionType": "Total Convection (15+ Cooking Modes)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Digital Touch Panel",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": false,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Standout value for 30\" induction with 15+ Total Convection modes including Steam Bake & Steam Roast",
+        "Bridge element pairs two induction zones for griddles or oblong pans",
+        "Includes temperature probe, Air Fry, Bread Proof, Dehydrate, and No Preheat"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfi3060bf",
+          "price": 1397
+        },
+        {
+          "name": "Ferguson Home",
+          "url": "https://www.fergusonhome.com/frigidaire-gcfi3060b/s1930843"
+        },
+        {
+          "name": "Appliance Palace",
+          "url": "https://appliancepalace.com/products/frigidaire-gcfi3060bf.html"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfi3060bf-range-front-eb03a8-1200.webp",
+          "category": "front",
+          "caption": "Front view — Smudge-Proof Stainless Steel"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfi3060bf-range-in-use-c43474-1200.webp",
+          "category": "cooktop",
+          "caption": "Induction cooktop in use with bridge & pan detection"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfi3060bf-range-oven-interior-256dbc-1200.webp",
+          "category": "interior",
+          "caption": "6.2 cu. ft. Total Convection oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfi3060bf-range-display-e9d891-1200.webp",
+          "category": "controls",
+          "caption": "Front digital touch control panel"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Frigidaire Gallery GCFI3060BF Induction Range Review",
+          "youtubeId": "FkE9YsipVy4",
+          "url": "https://www.youtube.com/watch?v=FkE9YsipVy4"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-gcfi3070bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCFI3070BF",
+      "name": "30\" Slide-In Induction Range with Steam Bake & Stone-Baked Pizza",
+      "cooktopType": "induction",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1597,
+        "msrp": 2899,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Uses Frigidaire Total Convection Steam Bake & Steam Roast by adding water to the recessed cool oven floor cavity, plus adds a 750°F Stone-Baked Pizza mode."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.2
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3600,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,600 W",
+        "powerScore": 90,
+        "summary": "5 induction elements with 3,600 W boost and Bridge zone"
+      },
+      "specs": {
+        "convectionType": "Total Convection + Stone-Baked Pizza",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Digital Touch Panel",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": true,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": false,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Adds dedicated 750°F+ Stone-Baked Pizza mode with included pizza stone, shield, and peel",
+        "Full Total Convection suite: Steam Bake, Steam Roast, Air Fry, Air Sous Vide, and Bread Proof",
+        "5-zone induction cooktop with Bridge element and temperature probe"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfi3070bf",
+          "price": 1597
+        },
+        {
+          "name": "Weir's Appliances",
+          "url": "https://www.weirsappliances.com/product/frigidaire-gallery-30-stainless-steel-slide-in-induction-range-with-stone-baked-pizza-gcfi3070bf-1803075"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfi3070bf-range-front-c17329-1200.webp",
+          "category": "front",
+          "caption": "Front view — GCFI3070BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfi3070bf-range-angle-left-f12509-1200.webp",
+          "category": "cooktop",
+          "caption": "Angled cooktop & front-control view"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfi3070bf-range-oven-interior-323563-1200.webp",
+          "category": "interior",
+          "caption": "6.2 cu. ft. oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfi3070bf-range-accessory-pizza-kit-6e4dd7-1200.webp",
+          "category": "extra",
+          "caption": "Included Stone-Baked Pizza kit"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Frigidaire Gallery GCFI3070BF Demo & Walkthrough",
+          "youtubeId": "jFGZZGD9NK0",
+          "url": "https://www.youtube.com/watch?v=jFGZZGD9NK0"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-pcfi3080af",
+      "brand": "Frigidaire Professional",
+      "model": "PCFI3080AF",
+      "name": "30\" Professional Slide-In Induction Range with Knobs & Total Convection",
+      "cooktopType": "induction",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1997,
+        "msrp": 3699,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Manual specifies adding 2.5 cups of water directly onto the cool recessed oven floor for Steam Bake and Steam Roast modes with Total Convection."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.2
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3600,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,600 W",
+        "powerScore": 90,
+        "summary": "5 induction zones controlled by heavy-duty metallic front knobs with 3,600 W boost & Bridge"
+      },
+      "specs": {
+        "convectionType": "Total Convection (True European)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Heavy-Duty Metallic Knobs + Digital Touch Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Rare induction range with physical heavy-duty metallic knobs instead of touch-only burner controls",
+        "Includes ReadyCook Air Fry tray, temperature probe, and smooth glide telescopic rack",
+        "Pro-style handle and Smudge-Proof stainless steel exterior"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfi3080af",
+          "price": 1997
+        },
+        {
+          "name": "Longenecker's Appliances",
+          "url": "https://www.longeneckersappliances.com/product/frigidaire-professional-30-smudge-proof-stainless-steel-slide-in-induction-range-pcfi3080af-1461253"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfi3080af-range-front-7b7eb8-1390.webp?v=2",
+          "category": "front",
+          "caption": "Front view — Frigidaire Professional PCFI3080AF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfi3080af-range-cooktop-b16775-1200.webp",
+          "category": "cooktop",
+          "caption": "5-zone induction cooktop with bridge element"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfi3080af-range-oven-interior-699adc-1397.webp?v=2",
+          "category": "interior",
+          "caption": "Oven interior with glide rack & probe"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfi3080af-range-controls-fab650-1200.webp",
+          "category": "controls",
+          "caption": "Heavy-duty metallic burner knobs & digital oven controls"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Frigidaire Professional PCFI3080AF Induction Walkthrough",
+          "youtubeId": "K8YCZjMIP2U",
+          "url": "https://www.youtube.com/watch?v=K8YCZjMIP2U"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-pcfi3085bf",
+      "brand": "Frigidaire Professional",
+      "model": "PCFI3085BF",
+      "name": "30\" Professional Induction Range with MatteGuard, Wi-Fi & Stone-Baked Pizza",
+      "cooktopType": "induction",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel / MatteGuard Glass",
+      "price": {
+        "street": 2293,
+        "msrp": 3799,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Total Convection Steam Bake & Steam Roast using water added to the cool oven floor recess, paired with Wi-Fi app control and Stone-Baked Pizza mode."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.2
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3600,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,600 W",
+        "powerScore": 90,
+        "summary": "5 induction zones with scratch-resistant MatteGuard glass, 3,600 W boost & Bridge"
+      },
+      "specs": {
+        "convectionType": "Total Convection + Stone-Baked Pizza",
+        "drawerType": "Storage Drawer",
+        "controlType": "Full-Color Front Touch Screen + Wi-Fi App",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": true,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": false,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Scratch-resistant MatteGuard glass cooktop reduces smudges and glare",
+        "Adds Wi-Fi connectivity, full-color touchscreen, and 750°F Stone-Baked Pizza kit",
+        "Full feature set: Steam Bake, Steam Roast, Air Fry, Air Sous Vide, Probe, and Glide Rack"
+      ],
+      "retailers": [
+        {
+          "name": "US Appliance",
+          "url": "https://www.us-appliance.com/frigidaire-professional-pcfi3085bf-30-induction-range-with-stone-baked-pizza-smudgeproof-stainless-steel.html",
+          "price": 2293
+        },
+        {
+          "name": "Warners' Stellian",
+          "url": "https://www.warnersstellian.com/product/11026/frigidaire-pcfi3085bf"
+        },
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfi3085bf"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfi3085bf-induction-range-front-9ef556-1200.webp",
+          "category": "front",
+          "caption": "Front view — PCFI3085BF with MatteGuard induction top"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfi3085bf-induction-range-lifestyle-3203f8-1200.webp",
+          "category": "cooktop",
+          "caption": "Cooktop & kitchen installation view"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfi3085bf-induction-range-oven-interior-2e8160-1200.webp",
+          "category": "interior",
+          "caption": "6.2 cu. ft. oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfi3085bf-induction-range-accessory-pizza-kit-76c9bf-1200.webp",
+          "category": "extra",
+          "caption": "Included Stone-Baked Pizza accessories"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "kitchenaid-ksis730pss",
+      "brand": "KitchenAid",
+      "model": "KSIS730PSS",
+      "name": "30\" 4-Element Slide-In Induction Convection Range with Steam Bake & Air Fry",
+      "cooktopType": "induction",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "PrintShield Stainless Steel",
+      "price": {
+        "street": 2889,
+        "msrp": 3699,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-tray",
+        "typeLabel": "Steam Bake (Removable Rack Water Reservoir)",
+        "summary": "Uses KitchenAid's included Steam Bake rack reservoir (holds 1.5 cups of water) to add steady moisture during baking for flaky pastries and crisp bread crusts."
+      },
+      "dimensions": {
+        "widthIn": 29.875,
+        "heightIn": 36.75,
+        "depthWithHandleIn": 28.875,
+        "depthWithoutHandleIn": 26.3125,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.4
+      },
+      "cooktop": {
+        "burnerCount": 4,
+        "maxPowerValue": 3700,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,700 W",
+        "powerScore": 92,
+        "summary": "4 induction elements with Bridge function, Performance Boost, and front metallic knobs"
+      },
+      "specs": {
+        "convectionType": "Even-Heat True Convection (Bow-Tie Design)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Metallic Knobs + Glass Touch Oven Controls",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": false,
+        "airFry": true,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": false,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": true,
+        "sabbathMode": false,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Generous 6.4 cu. ft. Even-Heat True Convection cavity with included Air Fry basket",
+        "Dedicated removable Steam Bake rack reservoir avoids pouring water onto the oven floor",
+        "Tactile stainless control knobs and FIT System 30\" cutout guarantee"
+      ],
+      "retailers": [
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/KitchenAid-30-Inch-4-Burner-Element-Induction-Slide-In-Convection-Range-with-Air-Fry-KSIS730PSS/325746160"
+        },
+        {
+          "name": "Costco",
+          "url": "https://www.costco.com/p/-/kitchenaid-30-inch-4-element-induction-slide-in-convection-range-with-air-fry/4000223826"
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KSIS730PSS.html"
+        },
+        {
+          "name": "Kee's Appliance",
+          "url": "https://www.keesappliance.com/products/KitchenAid/kta/ksis730pss.html",
+          "price": 2889
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/kitchenaid-ksis730pss-range-front-a7340e-963.webp?v=2",
+          "category": "front",
+          "caption": "Front view — KitchenAid KSIS730PSS"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/kitchenaid-ksis730pss-range-cooktop-2b98c9-1112.webp?v=2",
+          "category": "cooktop",
+          "caption": "4-element induction cooktop with bridge zone & front knobs"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/kitchenaid-ksis730pss-range-in-use-7a7f92-1600.webp?v=2",
+          "category": "interior",
+          "caption": "Oven in use with Air Fry & Steam Bake capabilities"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/kitchenaid-ksis730pss-range-dimensions-93fe69-1022.webp?v=2",
+          "category": "extra",
+          "caption": "Exterior & installation dimensions diagram"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "miele-hr16223i",
+      "brand": "Miele",
+      "model": "HR 1622-3 I",
+      "name": "30\" Induction Smart Range with Moisture Plus & M Touch Controls",
+      "cooktopType": "induction",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Clean Touch Stainless Steel",
+      "price": {
+        "street": 10299,
+        "msrp": 10299,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "moisture-plus",
+        "typeLabel": "Moisture Plus (Automated Steam Injection)",
+        "summary": "True active steam injection draws water through an intake tube into an internal steam generator and delivers up to 3 timed or manual bursts of steam for bakery-grade crust and roasting."
+      },
+      "dimensions": {
+        "widthIn": 29.9375,
+        "heightIn": 35.5,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26.5,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 4.59
+      },
+      "cooktop": {
+        "burnerCount": 4,
+        "maxPowerValue": 3850,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,850 W",
+        "powerScore": 98,
+        "summary": "4 German-engineered induction zones (up to 3,850 W TwinBooster) with heavy backlit pro knobs"
+      },
+      "specs": {
+        "convectionType": "TwinPower Dual Convection Fans + Crisp Function",
+        "drawerType": "None (Full-Height Cavity + Pedestal)",
+        "controlType": "Motorized M Touch Display + Backlit Pro Knobs",
+        "warranty": "2 Years Full"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": false,
+        "selfClean": true,
+        "steamClean": false,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": true,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Best-in-class active Moisture Plus steam injection with automated timed steam bursts",
+        "MasterChef Plus includes 100+ guided baking & bread programs plus a wireless roast probe",
+        "TwinPower dual convection fans, AirClean odor catalyzer, and 2-year warranty"
+      ],
+      "retailers": [
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/HR16223I.html",
+          "price": 10299
+        },
+        {
+          "name": "Miele Spec Sheet (PDF)",
+          "url": "https://assets.ajmadison.com/ajmadison/itemdocs/HR16223ICTS-specification.pdf"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/hr16223-162164b6c43a190.17882606_49c83.jpg",
+          "category": "front",
+          "caption": "Front view — Miele HR 1622-3 I Clean Touch Steel"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/hr16223-262164b7bd48682.78948225_a60c0.jpg",
+          "category": "cooktop",
+          "caption": "4-zone induction cooktop & motorized M Touch control panel"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Miele HR 1622 Induction Range Features & Moisture Plus",
+          "youtubeId": "0Bk6MirPcMo",
+          "url": "https://www.youtube.com/watch?v=0Bk6MirPcMo"
+        },
+        {
+          "title": "Yale Appliance Review: Miele HR 1622-3 I Induction Range",
+          "youtubeId": "0LKHM3DOlHA",
+          "url": "https://www.youtube.com/watch?v=0LKHM3DOlHA"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-gcfg3060bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCFG3060BF",
+      "name": "30\" Front-Control Slide-In Gas Range with Total Convection",
+      "cooktopType": "gas",
+      "ovenFuel": "gas",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1497,
+        "msrp": 2349,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Manual specifies pouring 2.5 cups of water onto the cool recessed oven floor for Steam Bake and Steam Roast modes powered by Total Convection."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.625,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 18000,
+        "maxPowerUnit": "BTU",
+        "maxPowerLabel": "18,000 BTU",
+        "powerScore": 82,
+        "summary": "5 sealed gas burners with 18,000 BTU Quick Boil, center 10,000 BTU oval burner & included cast-iron griddle"
+      },
+      "specs": {
+        "convectionType": "Total Convection (15+ Cooking Modes)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Metallic Knobs + Digital Touch Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "15+ Total Convection modes including Steam Bake, Steam Roast, Air Fry, Air Sous Vide & Bread Proof",
+        "5 sealed burners with continuous edge-to-edge grates and center cast-iron griddle",
+        "Includes integrated temperature probe and both Self-Clean + Steam Clean"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfg3060bf",
+          "price": 1497
+        },
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/p/Frigidaire-Gallery-30-in-6-cu-ft-5-Burner-Slide-In-Gas-Range-with-Total-Convection-and-Air-Fry-Smudge-Proof-Stainless-Steel-GCFG3060BF/341304665"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfg3060bf-range-front-689df2-1200.webp",
+          "category": "front",
+          "caption": "Front view — Frigidaire Gallery GCFG3060BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfg3060bf-range-angle-left-0fc328-1200.webp",
+          "category": "cooktop",
+          "caption": "5-burner continuous grate gas cooktop & center griddle"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfg3060bf-range-oven-interior-4582e9-1200.webp",
+          "category": "interior",
+          "caption": "6.0 cu. ft. gas convection oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfg3060bf-range-controls-84d707-1200.webp",
+          "category": "controls",
+          "caption": "Front knobs & Total Convection touch display"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Frigidaire Gallery GCFG3060BF Gas Range Review",
+          "youtubeId": "NNPkrpeE6mk",
+          "url": "https://www.youtube.com/watch?v=NNPkrpeE6mk"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-gcfg3070bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCFG3070BF",
+      "name": "30\" Slide-In Gas Range with Steam Bake & Stone-Baked Pizza",
+      "cooktopType": "gas",
+      "ovenFuel": "gas",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1597,
+        "msrp": 2699,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Manual specifies 2.5 cups of water poured into the cool oven floor recess for Steam Bake & Steam Roast, plus includes the 750°F Stone-Baked Pizza mode."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.625,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 18000,
+        "maxPowerUnit": "BTU",
+        "maxPowerLabel": "18,000 BTU",
+        "powerScore": 82,
+        "summary": "5 sealed gas burners up to 18,000 BTU with continuous grates & center griddle"
+      },
+      "specs": {
+        "convectionType": "Total Convection + Stone-Baked Pizza",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Metallic Knobs + Digital Touch Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": true,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Combines Steam Bake, Steam Roast, and high-heat Stone-Baked Pizza kit in a 30\" gas range",
+        "6.0 cu. ft. cavity with Air Fry, Air Sous Vide, Bread Proof, Dehydrate, and Probe",
+        "Center oval burner with integrated griddle for pancakes & flatbreads"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfg3070bf",
+          "price": 1597
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/GCFG3070BF.html"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfg3070bf-range-front-9ca0d7-1200.webp",
+          "category": "front",
+          "caption": "Front view — GCFG3070BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfg3070bf-range-cooktop-a5334b-1200.webp",
+          "category": "cooktop",
+          "caption": "Top-down view of 5-burner gas cooktop & center griddle"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfg3070bf-range-oven-interior-0cf448-1200.webp",
+          "category": "interior",
+          "caption": "6.0 cu. ft. oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfg3070bf-range-accessory-pizza-kit-d51133-1200.webp",
+          "category": "extra",
+          "caption": "Included Stone-Baked Pizza kit"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "frigidaire-pcfg3080af",
+      "brand": "Frigidaire Professional",
+      "model": "PCFG3080AF",
+      "name": "30\" Professional 6-Burner Slide-In Gas Range with Total Convection",
+      "cooktopType": "gas",
+      "ovenFuel": "gas",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1797,
+        "msrp": 3349,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Total Convection Steam Bake & Steam Roast modes infuse moisture during baking and roasting, paired with a heavy-duty 6-burner pro cooktop."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.625,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6
+      },
+      "cooktop": {
+        "burnerCount": 6,
+        "maxPowerValue": 18000,
+        "maxPowerUnit": "BTU",
+        "maxPowerLabel": "18,000 BTU",
+        "powerScore": 84,
+        "summary": "6 sealed gas burners (dual 18,000 BTU power burners + cast-iron griddle) on a 30\" footprint"
+      },
+      "specs": {
+        "convectionType": "Total Convection (True European)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Heavy-Duty Backlit Pro Knobs + Digital Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": false,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Rare 6-burner gas cooktop in a 30\" slide-in footprint with included cast-iron griddle",
+        "Heavy-duty backlit knobs, glide rack, Air Fry tray, and temperature probe included",
+        "Steam Bake, Steam Roast, Air Fry, Dehydrate, and No Preheat"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfg3080af",
+          "price": 1797
+        },
+        {
+          "name": "Frigidaire Spec Sheet (PDF)",
+          "url": "https://frigidaire.bynder.com/m/21f374740cae50e0/original/PCFG3080A_CA-pdf.pdf"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfg3080af-range-front-345660-1200.webp",
+          "category": "front",
+          "caption": "Front view — Frigidaire Professional PCFG3080AF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfg3080af-range-cooktop-0e264a-1200.webp",
+          "category": "cooktop",
+          "caption": "6-burner gas cooktop with continuous cast-iron grates"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfg3080af-range-open-d2c4d5-1200.webp",
+          "category": "interior",
+          "caption": "Open oven interior with glide rack"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfg3080af-range-controls-b25e3e-1200.webp",
+          "category": "controls",
+          "caption": "Heavy-duty backlit metallic knobs"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Frigidaire Professional PCFG3080AF Owner Walkthrough",
+          "youtubeId": "Cz7OZfS-Zrs",
+          "url": "https://www.youtube.com/watch?v=Cz7OZfS-Zrs"
+        }
+      ]
+    },
+    {
+      "id": "kitchenaid-ksgg700ess",
+      "brand": "KitchenAid",
+      "model": "KSGG700ESS",
+      "name": "30\" 5-Burner Slide-In Gas Convection Range with Steam Rack",
+      "cooktopType": "gas",
+      "ovenFuel": "gas",
+      "dualFuel": false,
+      "finish": "Stainless Steel",
+      "price": {
+        "street": 2338,
+        "msrp": 2599,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-tray",
+        "typeLabel": "Steam Rack (Removable Water Reservoir)",
+        "summary": "Includes KitchenAid's Steam Rack water reservoir to infuse steady moisture inside the Even-Heat True Convection gas oven while baking."
+      },
+      "dimensions": {
+        "widthIn": 29.875,
+        "heightIn": 36,
+        "depthWithHandleIn": 28.875,
+        "depthWithoutHandleIn": 26.375,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 5.8
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 17000,
+        "maxPowerUnit": "BTU",
+        "maxPowerLabel": "17,000 BTU",
+        "powerScore": 78,
+        "summary": "5 sealed burners (5,000 to 17,000 BTU) with satin-finish continuous cast-iron grates"
+      },
+      "specs": {
+        "convectionType": "Even-Heat True Convection (Bow-Tie Design)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Metallic Knobs + Glass Touch Oven Controls",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": false,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": false,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Classic KitchenAid slide-in fit with Even-Heat True Convection and EasyConvect conversion",
+        "Removable Steam Rack adds baking moisture without pouring water onto the oven floor",
+        "5,000 to 17,000 BTU burners for gentle simmering up to fast searing"
+      ],
+      "retailers": [
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KSGG700ESS.html"
+        },
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/b/Appliances-Ranges/KitchenAid/Griddle/Slide-In/N-5yc1vZc3o9ZueZ1z127ecZ1z1wfxs",
+          "price": 2338
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/ksgg700e_ss_front_view.jpg",
+          "category": "front",
+          "caption": "Front view — KitchenAid KSGG700ESS"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/ksgg700esscooktop63c140170c6039.72633171_1b8d2.png",
+          "category": "cooktop",
+          "caption": "5-burner sealed gas cooktop with continuous grates"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/ksgg700essopen63c13fad368189.96211270_fa858.png",
+          "category": "interior",
+          "caption": "5.8 cu. ft. Even-Heat True Convection oven interior"
+        }
+      ],
+      "videos": [
+        {
+          "title": "KitchenAid KSGG700ESS Slide-In Gas Range Review",
+          "youtubeId": "yTAZZFeCjPI",
+          "url": "https://www.youtube.com/watch?v=yTAZZFeCjPI"
+        },
+        {
+          "title": "KitchenAid KSGG700ESS Quick Overview",
+          "youtubeId": "PzN0Af4F6-w",
+          "url": "https://www.youtube.com/watch?v=PzN0Af4F6-w"
+        }
+      ]
+    },
+    {
+      "id": "kitchenaid-ksdb900ess",
+      "brand": "KitchenAid",
+      "model": "KSDB900ESS",
+      "name": "30\" Slide-In Dual Fuel Range with Steam Rack & Baking Drawer",
+      "cooktopType": "gas",
+      "ovenFuel": "electric",
+      "dualFuel": true,
+      "finish": "Stainless Steel",
+      "price": {
+        "street": 2899,
+        "msrp": 3499,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-tray",
+        "typeLabel": "Steam Rack (Removable Water Reservoir)",
+        "summary": "Pairs an electric Even-Heat True Convection oven with KitchenAid's removable Steam Rack water reservoir for crisp crusts and tender baking, plus a separate lower Baking Drawer."
+      },
+      "dimensions": {
+        "widthIn": 29.875,
+        "heightIn": 36,
+        "depthWithHandleIn": 28.875,
+        "depthWithoutHandleIn": 26.375,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 7.1
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 19000,
+        "maxPowerUnit": "BTU",
+        "maxPowerLabel": "19,000 BTU",
+        "powerScore": 86,
+        "summary": "5 sealed gas burners up to 19,000 BTU with continuous cast-iron grates"
+      },
+      "specs": {
+        "convectionType": "Even-Heat True Convection (Electric Oven)",
+        "drawerType": "Baking Drawer (up to 450°F, Slow Cook & Keep Warm)",
+        "controlType": "Front Metallic Knobs + Glass Touch Oven Controls",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": false,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": false,
+        "steamClean": true,
+        "warmingOrBakingDrawer": true,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": true
+      },
+      "highlights": [
+        "Massive 7.1 cu. ft. total capacity (6.4 cu. ft. main oven + functional 0.7 cu. ft. Baking Drawer)",
+        "Dual fuel delivers responsive 19,000 BTU gas cooktop + ultra-even electric baking oven",
+        "Includes Steam Rack, SatinGlide Max telescopic rack, and temperature probe"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/kitchenaid-ksdb900ess"
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KSDB900ESS.html"
+        },
+        {
+          "name": "Home Depot",
+          "url": "https://www.homedepot.com/b/Appliances-Ranges/KitchenAid/2988-in/N-5yc1vZc3o9ZueZ1z1vkoc",
+          "price": 2899
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/kitchenaid-ksdb900ess-range-front-8a1161-1059.webp?v=2",
+          "category": "front",
+          "caption": "Front view — KitchenAid KSDB900ESS Dual Fuel"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/kitchenaid-ksdb900ess-range-cooktop-1e41a9-1600.webp?v=2",
+          "category": "cooktop",
+          "caption": "5-burner 19,000 BTU gas cooktop"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/kitchenaid-ksdb900ess-range-oven-interior-1161e7-1076.webp?v=2",
+          "category": "interior",
+          "caption": "Electric Even-Heat True Convection oven interior & SatinGlide rack"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/kitchenaid-ksdb900ess-range-controls-5f501b-1112.webp?v=2",
+          "category": "controls",
+          "caption": "Front stainless knobs & glass touch controls"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/kitchenaid-ksdb900ess-range-dimensions-152f53-915.webp?v=2",
+          "category": "extra",
+          "caption": "Exterior & cutout dimensions diagram"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "miele-hr19243g",
+      "brand": "Miele",
+      "model": "HR 1924-3 G",
+      "name": "30\" Dual Fuel Smart Range with Moisture Plus & M Touch Controls",
+      "cooktopType": "gas",
+      "ovenFuel": "electric",
+      "dualFuel": true,
+      "finish": "Clean Touch Stainless Steel",
+      "price": {
+        "street": 9799,
+        "msrp": 11399,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "moisture-plus",
+        "typeLabel": "Moisture Plus (Automated Steam Injection)",
+        "summary": "True active Moisture Plus steam injection in a precision electric oven paired with three 19,500 BTU pro gas burners — delivers timed steam bursts for bakery-quality bread and roasts."
+      },
+      "dimensions": {
+        "widthIn": 29.9375,
+        "heightIn": 35.5,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26.5,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 4.59
+      },
+      "cooktop": {
+        "burnerCount": 4,
+        "maxPowerValue": 19500,
+        "maxPowerUnit": "BTU",
+        "maxPowerLabel": "19,500 BTU (×3)",
+        "powerScore": 96,
+        "summary": "4 sealed brass-core pro burners: three 19,500 BTU power burners + one 12,500 BTU simmer burner"
+      },
+      "specs": {
+        "convectionType": "TwinPower Dual Convection Fans + Crisp Function",
+        "drawerType": "None (Full-Height Cavity + Pedestal)",
+        "controlType": "Motorized M Touch Display + Backlit Pro Knobs",
+        "warranty": "2 Years Full"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": true,
+        "bridgeOrFlexZone": false,
+        "selfClean": true,
+        "steamClean": false,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": true,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": true
+      },
+      "highlights": [
+        "Three 19,500 BTU pro burners + Moisture Plus active steam injection electric oven",
+        "Wireless precision roast probe, MasterChef Plus 100+ programs, and motorized lift-up panel",
+        "Pyrolytic self-clean with ComfortClean dishwasher-safe grates and 2-year warranty"
+      ],
+      "retailers": [
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/HR19243G.html",
+          "price": 9799
+        },
+        {
+          "name": "Miele USA",
+          "url": "https://www.mieleusa.com/product/11791550/30-range-hr-1924-3-g-df-stainless-steel-clean-touch-steel",
+          "price": 11399
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/20000175098.highres6322318b53a6e3.10874601_60321.jpg",
+          "category": "front",
+          "caption": "Front view — Miele HR 1924-3 G Dual Fuel"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/20000175650.highres6322319d6db499.01436565_d21b2.jpg",
+          "category": "cooktop",
+          "caption": "4-burner pro gas cooktop & motorized M Touch display"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "frigidaire-gcfe3059bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCFE3059BF",
+      "name": "30\" Front-Control Electric Range with Steam Bake & Total Convection",
+      "cooktopType": "electric",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1027,
+        "msrp": 2149,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Entry-priced Total Convection electric range: add up to 2.5 cups of water onto the cool recessed oven floor for Steam Bake and Steam Roast modes."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 5.3
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3200,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,200 W",
+        "powerScore": 76,
+        "summary": "5 radiant ceramic-glass zones including 3,200 W EvenTemp dual element + 100 W Keep Warm zone"
+      },
+      "specs": {
+        "convectionType": "Total Convection (True European)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Knobs + Digital Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": false,
+        "bridgeOrFlexZone": false,
+        "selfClean": false,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Most affordable ~30\" front-control range with genuine Steam Bake, Steam Roast & Air Fry",
+        "5.3 cu. ft. cavity with No Preheat, Air Sous Vide, and physical burner knobs",
+        "Note: uses Steam Clean only (no high-heat pyrolytic Self-Clean)"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfe3059bf",
+          "price": 1027
+        },
+        {
+          "name": "Abt",
+          "url": "https://www.abt.com/Frigidaire-Gallery-Front-Control-Electric-Range-with-Total-Convection-30-Inch-Wide-in-Stainless-Steel-GCFE3059BF/p/224517.html"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3059bf-range-front-fd80e5-1200.webp",
+          "category": "front",
+          "caption": "Front view — Frigidaire Gallery GCFE3059BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3059bf-range-angle-left-cce73d-1200.webp",
+          "category": "cooktop",
+          "caption": "5-zone smooth radiant glass cooktop"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3059bf-range-open-64e4a9-1200.webp",
+          "category": "interior",
+          "caption": "5.3 cu. ft. oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3059bf-range-controls-373023-1200.webp",
+          "category": "controls",
+          "caption": "Front knobs & Total Convection controls"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "frigidaire-gcfe3060bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCFE3060BF",
+      "name": "30\" Front-Control Electric Range with Total Convection & Self-Clean",
+      "cooktopType": "electric",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1397,
+        "msrp": 2249,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Manual specifies 2.5 cups of water poured directly onto the cool recessed oven floor for Steam Bake and Steam Roast modes with 6.2 cu. ft. Total Convection."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.2
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3200,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,200 W",
+        "powerScore": 78,
+        "summary": "5 radiant ceramic-glass zones up to 3,200 W with Bridge element & Keep Warm zone"
+      },
+      "specs": {
+        "convectionType": "Total Convection (15+ Cooking Modes)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Knobs + Digital Touch Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Steps up from 3059BF with larger 6.2 cu. ft. oven, Self-Clean, Bridge element & Temp Probe",
+        "15+ Total Convection modes including Steam Bake, Steam Roast, Air Fry & Bread Proof",
+        "Strong balance of price, capacity, and front-control styling"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfe3060bf",
+          "price": 1397
+        },
+        {
+          "name": "Warners' Stellian",
+          "url": "https://www.warnersstellian.com/product/11001/frigidaire-gallery-gcfe3060bf"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3060bf-range-front-aef0f7-1200.webp",
+          "category": "front",
+          "caption": "Front view — Frigidaire Gallery GCFE3060BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3060bf-range-display-d39763-1200.webp",
+          "category": "cooktop",
+          "caption": "Front knobs, touch display & radiant cooktop edge"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3060bf-range-oven-interior-a9a684-1200.webp",
+          "category": "interior",
+          "caption": "6.2 cu. ft. Total Convection oven interior"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Frigidaire Gallery GCFE3060BF Electric Range Walkthrough",
+          "youtubeId": "76t3-ysRxbk",
+          "url": "https://www.youtube.com/watch?v=76t3-ysRxbk"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-gcfe3070bf",
+      "brand": "Frigidaire Gallery",
+      "model": "GCFE3070BF",
+      "name": "30\" Front-Control Electric Range with Steam Bake & Stone-Baked Pizza",
+      "cooktopType": "electric",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1497,
+        "msrp": 2599,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Combines recessed oven-floor Steam Bake & Steam Roast with Frigidaire's 750°F Stone-Baked Pizza mode inside a 6.2 cu. ft. electric cavity."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.2
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3200,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,200 W",
+        "powerScore": 78,
+        "summary": "5 radiant ceramic-glass zones up to 3,200 W with expandable elements & Keep Warm"
+      },
+      "specs": {
+        "convectionType": "Total Convection + Stone-Baked Pizza",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Knobs + Digital Touch Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": true,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Includes 750°F Stone-Baked Pizza kit (stone, shield, peel) for 2-minute artisan pizza",
+        "Steam Bake, Steam Roast, Air Fry, Air Sous Vide, Bread Proof, and Temperature Probe",
+        "Large 6.2 cu. ft. capacity with Self-Clean + Steam Clean"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-gallery-gcfe3070bf",
+          "price": 1497
+        },
+        {
+          "name": "RC Willey",
+          "url": "https://www.rcwilley.com/Appliances/Cooking/Ranges/Single-Oven/GCFE3070BF/120024489/Frigidaire-Gallery-30-Electric-Range-with-Stone-Baked-Pizza---Stainless-Steel-View"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3070bf-range-front-3fc306-1200.webp",
+          "category": "front",
+          "caption": "Front view — GCFE3070BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3070bf-range-cooktop-926f83-1200.webp",
+          "category": "cooktop",
+          "caption": "5-zone smooth radiant electric cooktop"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3070bf-range-oven-interior-456c8d-1200.webp",
+          "category": "interior",
+          "caption": "6.2 cu. ft. oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-gallery-gcfe3070bf-range-accessory-pizza-kit-6e4dd7-1200.webp",
+          "category": "extra",
+          "caption": "Included Stone-Baked Pizza kit"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Frigidaire Gallery GCFE3070BF Electric Range Overview",
+          "youtubeId": "ofbzYuFGwDM",
+          "url": "https://www.youtube.com/watch?v=ofbzYuFGwDM"
+        }
+      ]
+    },
+    {
+      "id": "frigidaire-pcfe3080af",
+      "brand": "Frigidaire Professional",
+      "model": "PCFE3080AF",
+      "name": "30\" Professional Slide-In Electric Range with Total Convection",
+      "cooktopType": "electric",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1797,
+        "msrp": 3149,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Owner's guide details Total Convection Steam Bake & Steam Roast modes using water in the cool recessed oven floor cavity."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.2
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3200,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,200 W",
+        "powerScore": 78,
+        "summary": "5 radiant ceramic-glass zones with 3,200 W dual element, Bridge element & Keep Warm"
+      },
+      "specs": {
+        "convectionType": "Total Convection (True European)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Heavy-Duty Backlit Pro Knobs + Digital Oven Display",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Pro-style backlit metallic knobs, heavy handle, glide rack, and included Air Fry tray",
+        "5 radiant zones with Bridge element for griddles and oversized roasting pans",
+        "Integrated Temperature Probe, Steam Bake, Steam Roast, Self-Clean & Steam Clean"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfe3080af",
+          "price": 1797
+        },
+        {
+          "name": "Owner's Guide (ManualOwl)",
+          "url": "https://www.manualowl.com/m/Frigidaire/PCFE3080AF/Manual/738864?page=34"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfe3080af-range-front-461f1e-1200.webp",
+          "category": "front",
+          "caption": "Front view — Frigidaire Professional PCFE3080AF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfe3080af-range-cooktop-5e80f1-1200.webp",
+          "category": "cooktop",
+          "caption": "5-zone smooth glass cooktop with Bridge element"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfe3080af-range-oven-interior-8fc412-1200.webp",
+          "category": "interior",
+          "caption": "6.2 cu. ft. oven interior with glide rack"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfe3080af-range-controls-ace0ce-1200.webp",
+          "category": "controls",
+          "caption": "Heavy-duty backlit metallic knobs"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "frigidaire-pcfe3085bf",
+      "brand": "Frigidaire Professional",
+      "model": "PCFE3085BF",
+      "name": "30\" Professional Electric Range with Wi-Fi, Color Touch & Stone-Baked Pizza",
+      "cooktopType": "electric",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Smudge-Proof Stainless Steel",
+      "price": {
+        "street": 1997,
+        "msrp": 3449,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-oven-floor",
+        "typeLabel": "Steam Bake & Steam Roast (Recessed Oven Floor)",
+        "summary": "Manual specifies 2.5 cups of water on the cool recessed oven floor for Steam Bake & Steam Roast, paired with color touchscreen, Wi-Fi app, and Stone-Baked Pizza mode."
+      },
+      "dimensions": {
+        "widthIn": 30,
+        "heightIn": 35.375,
+        "depthWithHandleIn": 28.5,
+        "depthWithoutHandleIn": 26,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.2
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3200,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,200 W",
+        "powerScore": 78,
+        "summary": "5 radiant ceramic-glass zones up to 3,200 W with Bridge & Keep Warm zone"
+      },
+      "specs": {
+        "convectionType": "Total Convection + Stone-Baked Pizza",
+        "drawerType": "Storage Drawer",
+        "controlType": "Full-Color Front Touch Screen + Wi-Fi App",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": true,
+        "airFry": true,
+        "airSousVide": true,
+        "stoneBakedPizza": true,
+        "breadProof": true,
+        "dehydrate": true,
+        "noPreheat": true,
+        "tempProbe": true,
+        "bridgeOrFlexZone": true,
+        "selfClean": true,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": true,
+        "physicalKnobs": false,
+        "telescopicRack": true,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Most feature-rich radiant electric range in the catalog (Wi-Fi, color touch, Stone-Baked Pizza)",
+        "Includes temperature probe, glide rack, pizza stone/shield/peel, and Air Fry",
+        "5-zone cooktop with Bridge element and both Self-Clean + Steam Clean"
+      ],
+      "retailers": [
+        {
+          "name": "Rochester Appliance",
+          "url": "https://www.rochesterappliance.com/products/frigidaire-professional-pcfe3085bf",
+          "price": 1997
+        },
+        {
+          "name": "C&D Appliance",
+          "url": "https://www.wesellappliances.com/product/frigidaire-professional-30-stainless-steel-freestanding-electric-range-with-stone-baked-pizza-mode-pcfe3085bf-2367264"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfe3085bf-range-front-42d552-1200.webp",
+          "category": "front",
+          "caption": "Front view — Frigidaire Professional PCFE3085BF"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfe3085bf-range-cooktop-619b14-1200.webp",
+          "category": "cooktop",
+          "caption": "5-zone radiant glass cooktop with bridge zone"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfe3085bf-range-oven-interior-21369c-1200.webp",
+          "category": "interior",
+          "caption": "6.2 cu. ft. oven interior"
+        },
+        {
+          "url": "https://www.rochesterappliance.com/assets/products/frigidaire-professional-pcfe3085bf-range-accessory-pizza-kit-76c9bf-1200.webp",
+          "category": "extra",
+          "caption": "Included Stone-Baked Pizza kit"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "kitchenaid-kseg700ess",
+      "brand": "KitchenAid",
+      "model": "KSEG700ESS",
+      "name": "30\" 5-Element Electric Slide-In Convection Range with Steam Rack",
+      "cooktopType": "electric",
+      "ovenFuel": "electric",
+      "dualFuel": false,
+      "finish": "Stainless Steel",
+      "price": {
+        "street": 1899,
+        "msrp": 2599,
+        "checkedAt": "2026-12-16"
+      },
+      "steam": {
+        "type": "steam-bake-tray",
+        "typeLabel": "Steam Rack (Removable Water Reservoir)",
+        "summary": "Includes KitchenAid's removable Steam Rack water pan to supply extra moisture inside the 6.4 cu. ft. Even-Heat True Convection electric oven."
+      },
+      "dimensions": {
+        "widthIn": 29.875,
+        "heightIn": 36,
+        "depthWithHandleIn": 28.875,
+        "depthWithoutHandleIn": 26.375,
+        "cutoutWidthIn": 30,
+        "cutoutDepthIn": 24,
+        "ovenCapacityCuFt": 6.4
+      },
+      "cooktop": {
+        "burnerCount": 5,
+        "maxPowerValue": 3000,
+        "maxPowerUnit": "W",
+        "maxPowerLabel": "3,000 W",
+        "powerScore": 75,
+        "summary": "5 radiant zones including 6\"/9\"/12\" Triple-Ring 3,000 W element, 10\" element & 100 W Warming Zone"
+      },
+      "specs": {
+        "convectionType": "Even-Heat True Convection (Bow-Tie Design)",
+        "drawerType": "Storage Drawer",
+        "controlType": "Front Metallic Knobs + Glass Touch Oven Controls",
+        "warranty": "1 Year Limited"
+      },
+      "features": {
+        "trueConvection": true,
+        "steamRoast": false,
+        "airFry": false,
+        "airSousVide": false,
+        "stoneBakedPizza": false,
+        "breadProof": true,
+        "dehydrate": false,
+        "noPreheat": false,
+        "tempProbe": false,
+        "bridgeOrFlexZone": true,
+        "selfClean": false,
+        "steamClean": true,
+        "warmingOrBakingDrawer": false,
+        "wifiSmart": false,
+        "physicalKnobs": true,
+        "telescopicRack": false,
+        "sabbathMode": true,
+        "dualFuel": false
+      },
+      "highlights": [
+        "Spacious 6.4 cu. ft. Even-Heat True Convection oven with included Steam Rack",
+        "Versatile 6\"/9\"/12\" triple-ring radiant element adapts to cookware of any size",
+        "KitchenAid FIT System guarantees fit into standard 30\" slide-in cutouts"
+      ],
+      "retailers": [
+        {
+          "name": "KitchenAid Official",
+          "url": "https://www.kitchenaid.com/major-appliances/ranges/electric-ranges/p.KSEG700ESS.html"
+        },
+        {
+          "name": "AJ Madison",
+          "url": "https://www.ajmadison.com/cgi-bin/ajmadison/KSEG700ESS.html"
+        },
+        {
+          "name": "Dunmore Appliance",
+          "url": "https://www.dunmoreappliance.com/KitchenAid-KSEG700ESS-SD-30-Inch-5-Element-Electric-Slide-In-Convection-Range",
+          "price": 1598
+        }
+      ],
+      "images": [
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/kseg700essf63c163220dac46.41338677_cf85c.png",
+          "category": "front",
+          "caption": "Front view — KitchenAid KSEG700ESS"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/kseg700essa63c1633c6bda63.91083983_6dc7e.png",
+          "category": "cooktop",
+          "caption": "5-element radiant cooktop with triple-ring zone"
+        },
+        {
+          "url": "https://assets.ajmadison.com/image/upload/c_limit,f_auto,fl_lossy.progressive,h_800,q_auto,w_800/v1/ajmadison/images/large_no_watermark/kseg700essa163c1634f04c315.65608254_e12d9.png",
+          "category": "interior",
+          "caption": "6.4 cu. ft. Even-Heat True Convection oven interior"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}
